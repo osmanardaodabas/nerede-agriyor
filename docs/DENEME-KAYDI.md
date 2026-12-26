@@ -6,9 +6,9 @@ Hedef kullanıcı: günde 7+ saat bilgisayar başında çalışan ofis çalışa
 
 Sunumda arayüz iyileştirmesini göstermek için aşağıdaki iki görsel bu klasöre eklenecektir:
 
-- Önceki durum: `docs/once.png`
+- Önce görsel (docs/once.png)
   ![Önceki arayüz ekran görüntüsü](once.png)
-- Sonraki durum: `docs/sonra.png`
+- Sonra görsel (docs/sonra.png)
   ![Sonraki arayüz ekran görüntüsü](sonra.png)
 
 ## Kısa Test Senaryosu
@@ -19,15 +19,15 @@ Sunumda arayüz iyileştirmesini göstermek için aşağıdaki iki görsel bu kl
 
 ## Deneme Tablosu (Şablon)
 
-| Katılımcı | Tarih | Cihaz (Mobil/Masaüstü) | Görev tamamlandı mı? | Takıldığı nokta | Alınan not / İyileştirme |
+| Deneyen kişi | Tarih | Cihaz | Takıldığı adım | Gözlem | Yapılan iyileştirme |
 |---|---|---|---|---|---|
-| K1 | GG.AA.YYYY | Mobil (360px) | Evet / Hayır | _örnek: sağ/sol görünümü karıştırdı_ | _örnek: gövde altı açıklama netleştirildi_ |
-| K2 | GG.AA.YYYY | Masaüstü | Evet / Hayır | | |
-| K3 | GG.AA.YYYY | Mobil | Evet / Hayır | | |
+| K1 | GG.AA.YYYY | Mobil (360px) | _örnek: Bölge seçimi_ | _örnek: sağ/sol görünümü karıştırdı_ | _örnek: gövde altı açıklama netleştirildi_ |
+| K2 | GG.AA.YYYY | Masaüstü | | | |
+| K3 | GG.AA.YYYY | Mobil | | | |
 
-## Öne Çıkan Gözlemler ve Yapılan Düzeltmeler
+## Öne Çıkan Gözlemler ve Yapılan İyileştirmeler
 
-- _Bulgu 1:_
-- _Yapılan değişiklik:_
-- _Bulgu 2:_
-- _Yapılan değişiklik:_
+- _Gözlem 1:_
+- _Yapılan iyileştirme:_
+- _Gözlem 2:_
+- _Yapılan iyileştirme:_
