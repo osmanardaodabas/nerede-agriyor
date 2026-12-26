@@ -172,6 +172,10 @@ async function handleGeneratePlan() {
   }
 
   state.isGeneratingPlan = true;
+  const submitBtn = document.getElementById("btn-questions-submit");
+  if (submitBtn) {
+    submitBtn.disabled = true;
+  }
 
   try {
     const loaded = await loadMovements();
@@ -194,13 +198,16 @@ async function handleGeneratePlan() {
     announce("Kişisel hareket planın hazır.");
   } finally {
     state.isGeneratingPlan = false;
+    if (submitBtn) {
+      submitBtn.disabled = false;
+    }
   }
 }
 
 /**
  * Plan ekranını çizer ve odak yönetimini uygular.
  */
-function openPlanScreen() {
+function openPlanScreen(focusCardIndex = null) {
   renderPlanScreen({
     todayCompleted: isTodayCompleted(),
     onAcknowledgeSafety: () => {
@@ -211,7 +218,6 @@ function openPlanScreen() {
     onSkipMovement: handleSkipMovement,
     onMarkDone: () => {
       markTodayCompleted();
-      openPlanScreen();
       announce("Bugünkü plan tamamlandı olarak işaretlendi.");
       openTrackingScreen();
     },
@@ -231,11 +237,30 @@ function openPlanScreen() {
       }
     },
     onGoHome: () => {
+      clearScenarioQuery();
       showScreen("giris", "intro-title");
     }
   });
 
   showScreen("plan", "plan-title");
+
+  if (focusCardIndex !== null) {
+    window.setTimeout(() => {
+      const card = document.querySelector(`[data-card-index="${focusCardIndex}"]`);
+      if (card) {
+        card.focus();
+      }
+    }, 40);
+  }
+}
+
+/**
+ * URL'deki demo senaryo parametresini (?s=...) temizler.
+ */
+function clearScenarioQuery() {
+  if (window.location.search) {
+    window.history.replaceState({}, "", window.location.pathname);
+  }
 }
 
 /**
@@ -266,7 +291,7 @@ function handleSkipMovement(index) {
 
   state.planResult.totalSeconds = calculateTotalSeconds(state.planResult.items);
   saveLastPlan(state.planResult);
-  openPlanScreen();
+  openPlanScreen(index);
 }
 
 /**
@@ -289,6 +314,7 @@ function openTrackingScreen() {
  * Seçimleri sıfırlayıp bölge seçimi ekranından yeni akış başlatır.
  */
 function startFreshFlow() {
+  clearScenarioQuery();
   resetSelections();
   updateRegionSelectionUI(handleToggleRegion);
   setRegionError("");
@@ -349,6 +375,7 @@ async function initApp() {
   if (brandHome) {
     brandHome.addEventListener("click", (event) => {
       event.preventDefault();
+      clearScenarioQuery();
       showScreen("giris", "intro-title");
     });
   }

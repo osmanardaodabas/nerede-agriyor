@@ -435,7 +435,7 @@ export function renderPlanScreen(handlers) {
 
     if (item.skipped) {
       return `
-        <article class="movement-card is-skipped" data-card-index="${index}">
+        <article class="movement-card is-skipped" data-card-index="${index}" tabindex="-1">
           <div class="movement-card-head">
             <div>
               <p class="movement-order">Hareket ${index + 1}</p>
@@ -451,7 +451,7 @@ export function renderPlanScreen(handlers) {
     }
 
     return `
-      <article class="movement-card" data-card-index="${index}">
+      <article class="movement-card" data-card-index="${index}" tabindex="-1">
         <div class="movement-card-head">
           <div>
             <p class="movement-order">Hareket ${index + 1}</p>
@@ -538,14 +538,20 @@ export function renderPlanScreen(handlers) {
   const skipButtons = container.querySelectorAll("[data-skip-index]");
   for (const btn of skipButtons) {
     btn.addEventListener("click", () => {
+      if (btn.disabled) {
+        return;
+      }
+      btn.disabled = true;
       const idx = Number(btn.dataset.skipIndex);
       const card = container.querySelector(`[data-card-index="${idx}"]`);
       if (card) {
         card.classList.add("is-fading");
       }
+      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const delay = prefersReduced ? 0 : 180;
       window.setTimeout(() => {
         handlers.onSkipMovement(idx);
-      }, 180);
+      }, delay);
     });
   }
 
