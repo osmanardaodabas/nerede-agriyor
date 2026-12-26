@@ -427,12 +427,16 @@ async function initApp() {
     });
   }
 
-  const loadedScenario = await applyScenarioFromUrl();
-  if (!loadedScenario) {
-    showScreen("giris");
-    // Arka planda hareket verisini önden çekerek geçiş hızını artır
-    loadMovements();
+  const params = new URLSearchParams(window.location.search);
+  const scenarioKey = params.get("s");
+  if (scenarioKey && DEMO_SCENARIOS[scenarioKey]) {
+    await applyScenarioFromUrl();
+    return;
   }
+
+  showScreen("giris");
+  // Arka planda hareket verisini önden çekerek geçiş hızını artır
+  loadMovements();
 }
 
 initApp();

@@ -107,15 +107,7 @@ export function renderRegionScreen(handlers) {
             <span class="selection-progress-cell"></span>
             <span class="selection-progress-cell"></span>
           </div>
-          <div id="region-empty-state" class="quick-start-box">
-            <p class="quick-start-text">Gövdeden bir bölge seç ya da kısa yolla başla:</p>
-            <div class="quick-start-buttons">
-              <button type="button" class="btn btn-secondary quick-region-btn" data-quick-region="boyun">Boyun</button>
-              <button type="button" class="btn btn-secondary quick-region-btn" data-quick-region="bel-sag">Bel</button>
-              <button type="button" class="btn btn-secondary quick-region-btn" data-quick-region="elbilegi-sag">Bilek</button>
-            </div>
-          </div>
-          <ul id="selected-regions-list" class="selected-chips" hidden></ul>
+          <ul id="selected-regions-list" class="selected-chips"></ul>
           <p id="region-warning" class="inline-warning" hidden></p>
         </div>
 
@@ -141,23 +133,15 @@ export function renderRegionScreen(handlers) {
   document.getElementById("btn-region-back").addEventListener("click", handlers.onBack);
   document.getElementById("btn-region-next").addEventListener("click", handlers.onNext);
 
-  const quickButtons = container.querySelectorAll("[data-quick-region]");
-  for (const btn of quickButtons) {
-    btn.addEventListener("click", () => {
-      handlers.onToggleRegion(btn.dataset.quickRegion);
-    });
-  }
-
   updateRegionSelectionUI(handlers.onToggleRegion);
 }
 
 /**
- * Bölge seçimi ekranındaki seçili listeyi, sayacı, ilerleme çubuğunu, boş durumu ve SVG vurgusunu günceller.
+ * Bölge seçimi ekranındaki seçili listeyi, sayacı, ilerleme çubuğunu ve SVG vurgusunu günceller.
  */
 export function updateRegionSelectionUI(onToggleRegion) {
   const svgHost = document.getElementById("body-svg-host");
   const listEl = document.getElementById("selected-regions-list");
-  const emptyStateEl = document.getElementById("region-empty-state");
   const progressEl = document.getElementById("selection-progress");
   const counterEl = document.getElementById("region-counter");
   const warningEl = document.getElementById("region-warning");
@@ -187,21 +171,14 @@ export function updateRegionSelectionUI(onToggleRegion) {
     }
   }
 
-  if (emptyStateEl) {
-    emptyStateEl.hidden = count > 0;
-  }
-
   if (!listEl) {
     return;
   }
 
   if (count === 0) {
-    listEl.innerHTML = "";
-    listEl.hidden = true;
+    listEl.innerHTML = `<li class="selected-empty">Henüz bölge seçmedin.</li>`;
     return;
   }
-
-  listEl.hidden = false;
 
   listEl.innerHTML = state.selectedRegions.map((id) => {
     const label = REGION_LABELS[id];
