@@ -355,19 +355,19 @@
 
 .body-svg-host {
   width: 100%;
-  max-width: 210px;
+  max-width: 200px;
   margin: 0 auto;
 }
 
 .body-svg { width: 100%; height: auto; display: block; }
-.body-svg .govde-kafa ellipse { fill: #d9d4c9; transition: fill 120ms ease; }
-.body-svg.has-selection .govde-kafa ellipse { fill: #e7e3da; }
+.body-svg .govde-kafa path { fill: #d9d4c9; transition: fill 120ms ease; }
+.body-svg.has-selection .govde-kafa path { fill: #e7e3da; }
 .body-svg .bolge { cursor: pointer; outline: none; }
-.body-svg .bolge polygon { fill: #d9d4c9; stroke: #f7f5f1; stroke-width: 1.5; transition: fill 120ms ease, stroke 120ms ease; }
-.body-svg.has-selection .bolge:not(.is-selected) polygon { fill: #e7e3da; }
-.body-svg .bolge:hover polygon { fill: #4f9c8d; }
-.body-svg .bolge.is-selected polygon { fill: #0f6b5c; stroke: #0b5247; stroke-width: 1.5; }
-.body-svg .bolge:focus-visible polygon { stroke: #1d1d1b; stroke-width: 3; }
+.body-svg .bolge .bolge-alan { fill: #d9d4c9; stroke: #f7f5f1; stroke-width: 1.2; transition: fill 120ms ease; }
+.body-svg.has-selection .bolge:not(.is-selected) .bolge-alan { fill: #e7e3da; }
+.body-svg .bolge:hover .bolge-alan { fill: #4f9c8d; }
+.body-svg .bolge.is-selected .bolge-alan { fill: #0f6b5c; stroke: #0b5247; }
+.body-svg .bolge:focus-visible .bolge-alan { stroke: #1d1d1b; stroke-width: 3; }
 
 .body-caption {
   font-size: var(--text-xs);
@@ -397,6 +397,51 @@
   font-size: var(--text-sm);
   font-weight: 700;
   color: var(--color-text-secondary);
+}
+
+/* 3 hücreli seçim ilerleme çubuğu */
+.selection-progress {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.selection-progress-cell {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-border-strong);
+  background-color: transparent;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.selection-progress-cell.is-filled {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* Bölge ekranı boş durum yönlendirme ve hızlı seçim butonları */
+.quick-start-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.quick-start-text {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.quick-start-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.quick-region-btn {
+  min-height: var(--touch-target);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
 }
 
 .selected-chips {
@@ -474,12 +519,12 @@
 
 @media (min-width: 768px) {
   .region-layout {
-    grid-template-columns: minmax(260px, 310px) 1fr;
+    grid-template-columns: minmax(260px, 300px) 1fr;
     gap: var(--space-7);
   }
 
   .body-svg-host {
-    max-width: 250px;
+    max-width: 240px;
   }
 }
 
@@ -871,6 +916,20 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-5);
+}
+
+.tracking-congrats {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--color-accent);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-hover);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--text-base);
 }
 
 .tracking-card {

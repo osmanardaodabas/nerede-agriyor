@@ -223,7 +223,8 @@ function openPlanScreen(focusCardIndex = null) {
     },
     onNewPlan: startFreshFlow,
     onBackToQuestions: () => {
-      showScreen("sorular", "pain-type-group");
+      clearScenarioQuery();
+      openQuestionsScreen();
     },
     onRetryLoad: async () => {
       const ok = await loadMovements();
@@ -341,9 +342,52 @@ async function applyScenarioFromUrl() {
 }
 
 /**
+ * Esc tuşuna basıldığında odak bir form alanında değilse bir önceki ekrana döner.
+ * Sıra: plan -> sorular -> bolge -> giris (takip -> giris).
+ */
+function handleEscapeKey(event) {
+  if (event.key !== "Escape") {
+    return;
+  }
+
+  const active = document.activeElement;
+  if (active) {
+    const tag = active.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || active.isContentEditable) {
+      return;
+    }
+  }
+
+  const previousMap = {
+    plan: { screen: "sorular", focus: "questions-title" },
+    sorular: { screen: "bolge", focus: "region-title" },
+    bolge: { screen: "giris", focus: "intro-title" },
+    takip: { screen: "giris", focus: "intro-title" }
+  };
+
+  const target = previousMap[state.currentScreen];
+  if (!target) {
+    return;
+  }
+
+  if (state.currentScreen === "plan") {
+    clearScenarioQuery();
+    openQuestionsScreen();
+    return;
+  }
+
+  if (state.currentScreen === "takip") {
+    clearScenarioQuery();
+  }
+  showScreen(target.screen, target.focus);
+}
+
+/**
  * Uygulamayı başlatır ve temel bağlantıları kurar.
  */
 async function initApp() {
+  document.addEventListener("keydown", handleEscapeKey);
+
   renderRegionScreen({
     onToggleRegion: handleToggleRegion,
     onBack: () => showScreen("giris", "intro-title"),
