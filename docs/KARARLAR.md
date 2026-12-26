@@ -9,7 +9,7 @@ Bu dosya, **Nerede Ağrıyor?** geliştirilirken alınan temel kararları ve kı
 - **Saf `js/plan.js` modülü:** Puanlama, kontrendike filtreleme ve güvenlik bayrakları DOM'a dokunmaz; Node üzerinden doğrudan test edilebilir.
 
 ## Gövde SVG ve Etkileşim
-- **Tek inline SVG (`js/govde.js`):** Tam insan silüeti (`<path class="siluet">`) ve `clipPath` (`#govde-kirp`) içine kırpılmış 13 etkileşimli bölge alanı + eklem ayırıcı çizgileri tek `viewBox` (`0 0 300 720`) içinde inline basılır. Ek ağ isteği oluşmaz ve her `<g>` bölgesi klavye ve CSS ile doğrudan kontrol edilir.
+- **Tek inline SVG (`js/govde.js`):** Tam insan silüeti (`<path class="siluet">`) ve `clipPath` (`#govde-kirp`) içine kırpılmış 13 etkileşimli bölge alanı + eklem ayırıcı çizgileri tek `viewBox` (`55 0 190 720`) içinde inline basılır. Ek ağ isteği oluşmaz ve her `<g>` bölgesi klavye ve CSS ile doğrudan kontrol edilir.
 - **Taşmasız bölge döşemesi:** Bölgeler gövde sınırları içinde düzenli eğri hatlarla birbirine yaslanır; seçili olmayan bölgeler soluklaşır, seçili bölge vurgu rengiyle ayrışır.
 - **En fazla 3 bölge sınırı:** Kullanıcı 4. bölgeyi seçtiğinde en eski seçim düşürülür. Böylece plan odaklanmış ve 4 dakika sınırına yakın kalır.
 - **Önden görünüm kuralı:** `-sag` id'leri görüntünün sol tarafındadır; bu bilgi hem gövde altında hem `aria-label` metinlerinde açıkça verilir.
