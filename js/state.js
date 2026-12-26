@@ -6,10 +6,11 @@
 export const MAX_REGIONS = 3;
 
 /*
- * 12 bölge id'sinin kullanıcıya gösterilen Türkçe adları.
+ * 13 bölge id'sinin kullanıcıya gösterilen Türkçe adları.
  * Görünüm önden olduğu için "-sag" görüntünün sol tarafına karşılık gelir.
  */
 export const REGION_LABELS = {
+  "bas": "Baş",
   "boyun": "Boyun",
   "omuz-sag": "Sağ omuz",
   "omuz-sol": "Sol omuz",

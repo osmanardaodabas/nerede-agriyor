@@ -638,5 +638,53 @@
     ],
     "kontrendike": ["uyusma"],
     "alternatif_id": "diz-sol-2"
+  },
+  {
+    "id": "bas-1",
+    "ad": "Şakak masajı",
+    "bolge": "bas",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Şakaklarına iki parmakla hafif baskı uygula.",
+    "adimlar": [
+      "Dirseklerini masaya koy, başını ellerine bırak.",
+      "İşaret parmaklarını şakaklarına yerleştir.",
+      "Küçük daireler çiz, baskıyı artırma."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bas-2"
+  },
+  {
+    "id": "bas-2",
+    "ad": "Baş derisi masajı",
+    "bolge": "bas",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Parmak uçlarınla saç derisini yavaşça hareket ettir.",
+    "adimlar": [
+      "Ellerini saçının içine sok.",
+      "Deriyi kafatasından hafifçe kaldır.",
+      "Alından enseye doğru ilerle."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bas-1"
+  },
+  {
+    "id": "bas-3",
+    "ad": "Çene gevşetme",
+    "bolge": "bas",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 40,
+    "seviye": "orta",
+    "tarif": "Alt çeneni gevşetip ağzını hafifçe arala.",
+    "adimlar": [
+      "Dik otur, dilini damağından ayır.",
+      "Çeneni serbest bırak, ağzını arala.",
+      "5 saniye bekle, dişlerini birleştirme."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bas-1"
   }
 ]

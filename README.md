@@ -39,7 +39,7 @@ Sunumda doğrudan hazır plan ekranına gitmek için:
 - `js/plan.js` — Saf puanlama, filtreleme ve güvenlik bayrakları
 - `js/render.js` — Ekran render'ları, hata/uyarı duyuruları ve odak yönetimi
 - `js/store.js` — `localStorage` JSON katmanı (son plan, 7 günlük şerit, tercih)
-- `data/movements.json` — 12 bölge için 40 mikro-hareket kaydı
+- `data/movements.json` — 13 bölge için 43 mikro-hareket kaydı
 - `docs/` — [KARARLAR.md](docs/KARARLAR.md), [KOD-REHBERI.md](docs/KOD-REHBERI.md), [KAYNAKCA.md](docs/KAYNAKCA.md), [DENEME-KAYDI.md](docs/DENEME-KAYDI.md)
 
 ## Yapay Zekâ Beyanı
