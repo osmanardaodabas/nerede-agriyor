@@ -357,16 +357,16 @@
 
 .body-svg-host {
   width: 100%;
-  max-width: 170px;
-  aspect-ratio: 180 / 610;
+  max-width: 210px;
+  aspect-ratio: 276.48 / 368.64;
   margin-inline: auto;
 }
 
 .body-svg { width: 100%; height: 100%; display: block; }
-.body-svg .siluet { fill: #d6d1c6; stroke: #c9c3b6; stroke-width: 1; }
+.body-svg .siluet { fill: #d6d1c6; stroke: #bdb7aa; stroke-width: 1.4; }
 .body-svg .bolge { cursor: pointer; outline: none; }
 .body-svg .bolge-alan { fill: transparent; pointer-events: all; transition: fill 120ms ease; }
-.body-svg .eklemler line { stroke: #efece6; stroke-width: 1.2; pointer-events: none; }
+.body-svg .eklemler line { stroke: #f7f5f1; stroke-width: 1.6; pointer-events: none; }
 .body-svg.has-selection .bolge:not(.is-selected) .bolge-alan { fill: rgba(217, 212, 201, .55); }
 .body-svg .bolge:hover .bolge-alan { fill: rgba(15, 107, 92, .30); }
 .body-svg .bolge.is-selected .bolge-alan { fill: #0f6b5c; }
@@ -497,12 +497,12 @@
 
 @media (min-width: 768px) {
   .region-layout {
-    grid-template-columns: minmax(220px, 260px) 1fr;
+    grid-template-columns: minmax(260px, 300px) 1fr;
     gap: var(--space-7);
   }
 
   .body-svg-host {
-    max-width: 190px;
+    max-width: 250px;
   }
 }
 
