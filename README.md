@@ -10,7 +10,7 @@ BİLP2135 Web II final projesi. Tamamen istemci tarafında (saf HTML, CSS, vanil
 
 1. Giriş ekranından **Başla** butonuna bas.
 2. İnsan silüeti üzerinde ağrıyan bölgeyi seç (en fazla 3 bölge; klavyeyle `Tab` + `Enter`).
-3. Ağrı tipini ve süresini seçip **Planımı oluştur** de; çıkan kartlarda **Yapamadım**, **Yazdır** ve **Bugün yaptım** butonlarını dene.
+3. Ağrı tipini ve süresini seçip **Planımı oluştur** de; çıkan kartlarda **Yapamadım**, **Yeni plan** ve **Bugün yaptım** butonlarını dene.
 
 ## Demo senaryoları
 
@@ -33,7 +33,6 @@ Sunumda doğrudan hazır plan ekranına gitmek için:
 - `styles/tokens.css` — Renk, boşluk, punto, yarıçap ve gölge değişkenleri
 - `styles/base.css` — Reset, tipografi, odak halkaları, `prefers-reduced-motion`
 - `styles/app.css` — Mobil öncelikli ekran düzenleri (360px+)
-- `styles/print.css` — Plan yazdırma düzeni (A4)
 - `js/main.js` — Başlatma, yönlendirme, URL senaryoları (`?s=a` / `?s=b`)
 - `js/state.js` — Merkezi `state` nesnesi ve güncelleme fonksiyonları
 - `js/govde.js` — Birleşik inline gövde SVG'si, vurgulama ve klavye gezinmesi

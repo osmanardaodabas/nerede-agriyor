@@ -221,9 +221,6 @@ function openPlanScreen(focusCardIndex = null) {
       announce("Bugünkü plan tamamlandı olarak işaretlendi.");
       openTrackingScreen();
     },
-    onPrint: () => {
-      window.print();
-    },
     onNewPlan: startFreshFlow,
     onBackToQuestions: () => {
       showScreen("sorular", "pain-type-group");
