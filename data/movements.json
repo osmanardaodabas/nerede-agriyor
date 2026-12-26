@@ -1,0 +1,642 @@
+[
+  {
+    "id": "boyun-1",
+    "ad": "Çene çekme",
+    "bolge": "boyun",
+    "tipler": ["sertlik"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Çeneni geriye, boynun arkasını uzatacak şekilde çek.",
+    "adimlar": [
+      "Dik otur, omuzları indir.",
+      "Çeneni geri al, çift çene yap.",
+      "5 saniye tut, bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "boyun-2"
+  },
+  {
+    "id": "boyun-2",
+    "ad": "Boyun yan esnetme",
+    "bolge": "boyun",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 60,
+    "seviye": "nazik",
+    "tarif": "Kulağını omzuna yaklaştırarak boynunun yan tarafını nazikçe uzat.",
+    "adimlar": [
+      "Dik otur, bakışların karşıda olsun.",
+      "Sağ kulağını sağ omzuna yaklaştır.",
+      "30 saniye sonra diğer yöne geç."
+    ],
+    "kontrendike": ["zonklama"],
+    "alternatif_id": "boyun-3"
+  },
+  {
+    "id": "boyun-3",
+    "ad": "Kürek kemiği sıkıştırma",
+    "bolge": "boyun",
+    "tipler": ["sertlik", "uyusma", "yanma"],
+    "sure_sn": 60,
+    "seviye": "nazik",
+    "tarif": "Kürek kemiklerini birbirine doğru çekerek boyun çevresindeki yükü azalt.",
+    "adimlar": [
+      "Omuzlarını kulaklarından uzak tut.",
+      "Kürek kemiklerini hafifçe geriye sıkıştır.",
+      "5 saniye tut, yavaşça bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "boyun-4"
+  },
+  {
+    "id": "boyun-4",
+    "ad": "Çapraz boyun bakışı",
+    "bolge": "boyun",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 50,
+    "seviye": "orta",
+    "tarif": "Başını yavaşça omzuna doğru çevirip kontrollü şekilde geri dön.",
+    "adimlar": [
+      "Omurganı dik konumda tut.",
+      "Başını ağrı sınırında sağa çevir.",
+      "3 saniye bekle, ortaya dön ve sola geç."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "boyun-1"
+  },
+  {
+    "id": "omuz-sag-1",
+    "ad": "Omuz çemberi",
+    "bolge": "omuz-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sağ omzunu yavaşça geriye doğru daire çizdir.",
+    "adimlar": [
+      "Dik dur, kolu serbest bırak.",
+      "Küçük daireler çiz.",
+      "Yönü 20 saniyede bir değiştir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "omuz-sag-2"
+  },
+  {
+    "id": "omuz-sag-2",
+    "ad": "Sağ omuz asansörü",
+    "bolge": "omuz-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Sağ omzunu kulağına doğru kaldırıp nefes vererek tamamen bırak.",
+    "adimlar": [
+      "Nefes alırken sağ omzunu yavaşça kaldır.",
+      "Üst noktada 3 saniye bekle.",
+      "Nefes verirken omzunu yavaşça bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "omuz-sag-3"
+  },
+  {
+    "id": "omuz-sag-3",
+    "ad": "Kapı eğiminde göğüs açma (sağ)",
+    "bolge": "omuz-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Sağ ön kolunu kapı kasasına dayayarak göğsünü nazikçe öne taşı.",
+    "adimlar": [
+      "Sağ dirseğini omuz hizasında kasaya daya.",
+      "Ayağınla küçük bir adım öne çık.",
+      "Gerilimi hissedince 20 saniye sabit kal."
+    ],
+    "kontrendike": ["zonklama", "uyusma"],
+    "alternatif_id": "omuz-sag-1"
+  },
+  {
+    "id": "omuz-sol-1",
+    "ad": "Sol omuz çemberi",
+    "bolge": "omuz-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sol omzunu yavaşça geriye doğru küçük dairelerle hareket ettir.",
+    "adimlar": [
+      "Dik dur, sol kolunu serbest bırak.",
+      "Omuz başıyla küçük daireler çiz.",
+      "Yönü 20 saniyede bir değiştir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "omuz-sol-2"
+  },
+  {
+    "id": "omuz-sol-2",
+    "ad": "Sol omuz asansörü",
+    "bolge": "omuz-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Sol omzunu hafifçe yukarı çekip nefesle birlikte gevşet.",
+    "adimlar": [
+      "Nefes alırken sol omzunu kaldır.",
+      "3 saniye bekleyip gerginliği fark et.",
+      "Nefes verirken omzunu aşağı bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "omuz-sol-3"
+  },
+  {
+    "id": "omuz-sol-3",
+    "ad": "Kapı eğiminde göğüs açma (sol)",
+    "bolge": "omuz-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Sol ön kolunu kapı kasasına dayayarak göğsün ön kısmını aç.",
+    "adimlar": [
+      "Sol dirseğini omuz hizasında kasaya daya.",
+      "Gövdeni yavaşça öne doğru yasla.",
+      "Rahat nefeste 20 saniye tut."
+    ],
+    "kontrendike": ["zonklama", "uyusma"],
+    "alternatif_id": "omuz-sol-1"
+  },
+  {
+    "id": "ust-sirt-1",
+    "ad": "Duvarda melek",
+    "bolge": "ust-sirt",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Sırtını duvara yaslayıp kollarını yavaşça yukarı ve aşağı kaydır.",
+    "adimlar": [
+      "Başını ve sırtını duvara yasla.",
+      "Dirsekleri bükük tutup duvara yaklaştır.",
+      "Kollarını yavaşça kaldırıp indir."
+    ],
+    "kontrendike": ["zonklama"],
+    "alternatif_id": "ust-sirt-2"
+  },
+  {
+    "id": "ust-sirt-2",
+    "ad": "Kedi-deve",
+    "bolge": "ust-sirt",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 60,
+    "seviye": "nazik",
+    "tarif": "Dört ayak üzerinde sırtını sırayla kamburlaştırıp yumuşakça çukurlaştır.",
+    "adimlar": [
+      "Eller omuz, dizler kalça altında dursun.",
+      "Nefes verirken sırtını yukarı yuvarla.",
+      "Nefes alırken göğsünü öne aç."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ust-sirt-3"
+  },
+  {
+    "id": "ust-sirt-3",
+    "ad": "Otururken göğüs açma",
+    "bolge": "ust-sirt",
+    "tipler": ["sertlik", "yanma", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Sandalyede ellerini gövdenin arkasında buluşturup kürek kemiklerini aç.",
+    "adimlar": [
+      "Sandalye ucuna dik otur.",
+      "Omuzlarını geriye alıp göğsünü yükselt.",
+      "Derin nefes alarak 5 saniye tut."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ust-sirt-4"
+  },
+  {
+    "id": "ust-sirt-4",
+    "ad": "Otururken gövde döndürme",
+    "bolge": "ust-sirt",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Kalçanı sabit tutup üst gövdeni yavaşça sağa ve sola çevir.",
+    "adimlar": [
+      "Ayaklarını yere düz bas.",
+      "Elini karşı dizine koyup üst sırtını çevir.",
+      "Her iki yönde 15 saniye bekle."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "ust-sirt-2"
+  },
+  {
+    "id": "bel-sag-1",
+    "ad": "Pelvik eğim",
+    "bolge": "bel-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sırtüstü yatarken belini yatağa doğru bastır.",
+    "adimlar": [
+      "Dizler bükülü sırtüstü yat.",
+      "Belini yatağa bastır.",
+      "5 saniye tut, bırak."
+    ],
+    "kontrendike": ["zonklama"],
+    "alternatif_id": "bel-sag-2"
+  },
+  {
+    "id": "bel-sag-2",
+    "ad": "Kalça köprüsü",
+    "bolge": "bel-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Sırtüstü yatarken kalçanı kontrollü kaldırıp bel çevresini destekle.",
+    "adimlar": [
+      "Dizler bükülü, ayaklar yere bassın.",
+      "Kalçanı sıkıp diz-omuz çizgisine kaldır.",
+      "3 saniye tut, yavaşça indir."
+    ],
+    "kontrendike": ["zonklama", "uyusma"],
+    "alternatif_id": "bel-sag-3"
+  },
+  {
+    "id": "bel-sag-3",
+    "ad": "Sağ diz göğse çekme",
+    "bolge": "bel-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Sırtüstü yatarken sağ dizini ellerinle nazikçe göğsüne yaklaştır.",
+    "adimlar": [
+      "Sol dizini bükülü yerde tut.",
+      "Sağ dizini zorlamadan göğsüne çek.",
+      "20 saniye tut, yavaşça bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bel-sag-4"
+  },
+  {
+    "id": "bel-sag-4",
+    "ad": "Ayakta bel gevşetme nefesi",
+    "bolge": "bel-sag",
+    "tipler": ["yanma", "zonklama", "uyusma"],
+    "sure_sn": 45,
+    "seviye": "nazik",
+    "tarif": "Sandalyede sırtını destekleyip diyafram nefesiyle bel kaslarını yumuşat.",
+    "adimlar": [
+      "Sırtını yaslayıp ayaklarını yere koy.",
+      "Burnundan 4 saniyede nefes al.",
+      "Ağzından 6 saniyede yavaşça ver."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bel-sag-1"
+  },
+  {
+    "id": "bel-sol-1",
+    "ad": "Pelvik eğim (sol odaklı)",
+    "bolge": "bel-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Sırtüstü yatıp sol bel boşluğunu nazikçe yere yaklaştır.",
+    "adimlar": [
+      "Dizler bükülü sırtüstü yat.",
+      "Karnını hafifçe topla, belini yere bastır.",
+      "5 saniye tut, rahatça bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bel-sol-2"
+  },
+  {
+    "id": "bel-sol-2",
+    "ad": "Sol diz göğse çekme",
+    "bolge": "bel-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Katlanmadan, sırtüstü destekli şekilde sol dizini yavaşça göğsüne çek.",
+    "adimlar": [
+      "Sağ ayağını yerde bükülü tut.",
+      "Sol dizini uyluk arkasından tutarak çek.",
+      "20 saniye tut, kontrolle indir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bel-sol-3"
+  },
+  {
+    "id": "bel-sol-3",
+    "ad": "Destekli karın nefesi",
+    "bolge": "bel-sol",
+    "tipler": ["uyusma", "zonklama", "yanma"],
+    "sure_sn": 60,
+    "seviye": "nazik",
+    "tarif": "Sırtını yaslayarak derin nefes al ve sol belindeki gerginliği bırak.",
+    "adimlar": [
+      "Sırtını düz bir yere veya mindere yasla.",
+      "Ellerini karnına koy, 4 saniyede nefes al.",
+      "6 saniyede verirken belini gevşet."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "bel-sol-1"
+  },
+  {
+    "id": "bel-sol-4",
+    "ad": "Kalça köprüsü (hafif)",
+    "bolge": "bel-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Kalçanı çok yükseltmeden kaldırıp belini koruyan kasları çalıştır.",
+    "adimlar": [
+      "Dizler bükülü sırtüstü uzan.",
+      "Kalçanı yerden bir karış kadar kaldır.",
+      "3 saniye bekleyip yavaşça indir."
+    ],
+    "kontrendike": ["zonklama", "uyusma"],
+    "alternatif_id": "bel-sol-1"
+  },
+  {
+    "id": "dirsek-sag-1",
+    "ad": "Sağ ön kol ekstansör germe",
+    "bolge": "dirsek-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 45,
+    "seviye": "nazik",
+    "tarif": "Sağ kolunu öne uzatıp el sırtından kendine doğru nazikçe çek.",
+    "adimlar": [
+      "Sağ dirseğini düz ama kilitlenmeden tut.",
+      "Sol elinle sağ elini aşağı bük.",
+      "15 saniye tut, 2 kez tekrarla."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "dirsek-sag-2"
+  },
+  {
+    "id": "dirsek-sag-2",
+    "ad": "Sağ ön kol döndürme",
+    "bolge": "dirsek-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 45,
+    "seviye": "nazik",
+    "tarif": "Sağ dirseğin gövde yanında bükülüyken avuç içini yukarı ve aşağı çevir.",
+    "adimlar": [
+      "Dirseğini 90 derece büküp yanında tut.",
+      "Avucunu yavaşça tavana çevir.",
+      "Ardından yere çevir, ritmi koru."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "dirsek-sag-3"
+  },
+  {
+    "id": "dirsek-sag-3",
+    "ad": "Sağ dirsek bük-aç",
+    "bolge": "dirsek-sag",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 50,
+    "seviye": "orta",
+    "tarif": "Ağırlık almadan sağ dirseğini tam aralığa yakın yavaşça büküp aç.",
+    "adimlar": [
+      "Omzunu rahat bırak, avucun yukarı baksın.",
+      "Elini omzuna doğru yavaşça yaklaştır.",
+      "Kontrollü biçimde başa dön."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "dirsek-sag-2"
+  },
+  {
+    "id": "dirsek-sol-1",
+    "ad": "Sol ön kol ekstansör germe",
+    "bolge": "dirsek-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 45,
+    "seviye": "nazik",
+    "tarif": "Sol kolunu öne uzatıp elini hafifçe aşağı doğru çek.",
+    "adimlar": [
+      "Sol kolunu omuz hizasında öne uzat.",
+      "Sağ elinle sol el sırtını kendine çek.",
+      "15 saniye bekle, bırak."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "dirsek-sol-2"
+  },
+  {
+    "id": "dirsek-sol-2",
+    "ad": "Sol ön kol döndürme",
+    "bolge": "dirsek-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 45,
+    "seviye": "nazik",
+    "tarif": "Sol dirseğini yanında sabit tutup avucunu sırayla yukarı ve aşağı çevir.",
+    "adimlar": [
+      "Sol dirseğini gövdene yakın tut.",
+      "Avuç içini yavaşça yukarı çevir.",
+      "2 saniye bekle, aşağı çevir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "dirsek-sol-3"
+  },
+  {
+    "id": "dirsek-sol-3",
+    "ad": "Sol dirsek bük-aç",
+    "bolge": "dirsek-sol",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 50,
+    "seviye": "orta",
+    "tarif": "Yük almadan sol dirseğini yumuşak bir tempoyla açıp kapat.",
+    "adimlar": [
+      "Dik otur, sol omzunu indirilmiş tut.",
+      "Elini omzuna doğru bük.",
+      "Aynı hızla kolunu tekrar düzleştir."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "dirsek-sol-2"
+  },
+  {
+    "id": "elbilegi-sag-1",
+    "ad": "Bilek çevirme (sağ)",
+    "bolge": "elbilegi-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sağ el bileğini gevşek tutup her iki yöne yavaşça daireler çiz.",
+    "adimlar": [
+      "Parmaklarını kasmadan hafifçe kıvır.",
+      "Saat yönünde 10 küçük daire çiz.",
+      "Ters yönde 10 daireyle bitir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "elbilegi-sag-2"
+  },
+  {
+    "id": "elbilegi-sag-2",
+    "ad": "Sağ parmak aç-kapa",
+    "bolge": "elbilegi-sag",
+    "tipler": ["sertlik", "uyusma", "yanma"],
+    "sure_sn": 45,
+    "seviye": "nazik",
+    "tarif": "Sağ el parmaklarını genişçe açıp sonra yumuşakça yumruk yap.",
+    "adimlar": [
+      "Ön kolunu masaya veya bacağına yasla.",
+      "Parmaklarını 3 saniye boyunca geniş aç.",
+      "Sıkmadan yumruk yap, 10 kez tekrarla."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "elbilegi-sag-3"
+  },
+  {
+    "id": "elbilegi-sag-3",
+    "ad": "Sağ avuç içi germe",
+    "bolge": "elbilegi-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 50,
+    "seviye": "orta",
+    "tarif": "Sağ kolunu düz tutarak parmaklarını diğer elinle geriye esnet.",
+    "adimlar": [
+      "Sağ kolunu önüne doğru uzat.",
+      "Sol elinle sağ parmakları kendine çek.",
+      "20 saniye tut, bırak."
+    ],
+    "kontrendike": ["zonklama", "uyusma"],
+    "alternatif_id": "elbilegi-sag-1"
+  },
+  {
+    "id": "elbilegi-sol-1",
+    "ad": "Bilek çevirme (sol)",
+    "bolge": "elbilegi-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sol el bileğini serbest bırakarak yavaşça iki yöne döndür.",
+    "adimlar": [
+      "Sol elini rahat bir yumruk yap.",
+      "Saat yönünde 10 yumuşak daire çiz.",
+      "Yön değiştirip 10 daire daha yap."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "elbilegi-sol-2"
+  },
+  {
+    "id": "elbilegi-sol-2",
+    "ad": "Sol parmak aç-kapa",
+    "bolge": "elbilegi-sol",
+    "tipler": ["sertlik", "uyusma", "yanma"],
+    "sure_sn": 45,
+    "seviye": "nazik",
+    "tarif": "Sol elindeki gerginliği azaltmak için parmakları sırayla açıp kapat.",
+    "adimlar": [
+      "Sol ön kolunu destekli bir yüzeye koy.",
+      "Parmaklarını olabildiğince rahat aç.",
+      "Yumuşakça kapat, akıcı biçimde tekrarla."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "elbilegi-sol-3"
+  },
+  {
+    "id": "elbilegi-sol-3",
+    "ad": "Sol avuç içi germe",
+    "bolge": "elbilegi-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 50,
+    "seviye": "orta",
+    "tarif": "Sol parmaklarını sağ elinle geriye çekerek bileğin ön kısmını aç.",
+    "adimlar": [
+      "Sol kolunu önüne düz uzat.",
+      "Sağ elinle sol parmakları nazikçe çek.",
+      "20 saniye tut, bırak."
+    ],
+    "kontrendike": ["zonklama", "uyusma"],
+    "alternatif_id": "elbilegi-sol-1"
+  },
+  {
+    "id": "diz-sag-1",
+    "ad": "Baldır germe (sağ)",
+    "bolge": "diz-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Ellerini duvara yaslayıp sağ topuğunu yere bastırarak arka bacağı uzat.",
+    "adimlar": [
+      "Sağ ayağını arkaya doğru bir adım at.",
+      "Sağ topuğunu yerden kaldırmadan öne eğil.",
+      "20 saniye bekle, gevşe."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "diz-sag-2"
+  },
+  {
+    "id": "diz-sag-2",
+    "ad": "Otururken sağ diz uzatma",
+    "bolge": "diz-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Sandalyede otururken sağ bacağını yerden kaldırıp yavaşça düzleştir.",
+    "adimlar": [
+      "Sandalye sırtına dik yaslan.",
+      "Sağ ayağını öne doğru yavaşça kaldır.",
+      "3 saniye tut, kontrolle indir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "diz-sag-3"
+  },
+  {
+    "id": "diz-sag-3",
+    "ad": "Sağ üst bacak germe",
+    "bolge": "diz-sag",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Bir yere tutunup sağ ayağını arkaya çekerek ön bacak kasını esnet.",
+    "adimlar": [
+      "Sol elinle duvardan veya sandalyeden destek al.",
+      "Sağ bileğini tutup topuğunu kalçana yaklaştır.",
+      "Dizini diğer dizinin hizasında 20 saniye tut."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "diz-sag-2"
+  },
+  {
+    "id": "diz-sol-1",
+    "ad": "Baldır germe (sol)",
+    "bolge": "diz-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Duvar desteğiyle sol topuğunu yere bastırıp baldırını rahatça esnet.",
+    "adimlar": [
+      "Sol ayağını bir adım geriye yerleştir.",
+      "Sol bacağını düz tutup ağırlığını öne ver.",
+      "20 saniye bekle, yavaşça doğrul."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "diz-sol-2"
+  },
+  {
+    "id": "diz-sol-2",
+    "ad": "Otururken sol diz uzatma",
+    "bolge": "diz-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 50,
+    "seviye": "nazik",
+    "tarif": "Sandalyede sırtını destekleyip sol bacağını kontrollü olarak düzleştir.",
+    "adimlar": [
+      "Sandalyede rahat ve dik otur.",
+      "Sol ayağını öne doğru yavaşça yükselt.",
+      "3 saniye bekleyip yumuşakça indir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "diz-sol-3"
+  },
+  {
+    "id": "diz-sol-3",
+    "ad": "Sol üst bacak germe",
+    "bolge": "diz-sol",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 60,
+    "seviye": "orta",
+    "tarif": "Destek alarak sol ayağını geriye bük ve uyluk ön kısmını uzat.",
+    "adimlar": [
+      "Sağ elinle sabit bir yere tutun.",
+      "Sol bileğini tutup topuğunu kalçana yaklaştır.",
+      "Belini çukurlaştırmadan 20 saniye tut."
+    ],
+    "kontrendike": ["uyusma"],
+    "alternatif_id": "diz-sol-2"
+  }
+]
