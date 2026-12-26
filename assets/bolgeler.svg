@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276.48 368.64" width="276.48" height="368.64">
+  <g id="boyun" class="bolge"><polygon points="118,50 158,50 165,70 112,70"/></g>
+  <g id="omuz-sag" class="bolge"><polygon points="112,66 100,70 43,92 55,104 110,104"/></g>
+  <g id="omuz-sol" class="bolge"><polygon points="165,66 177,70 232,92 222,104 167,104"/></g>
+  <g id="ust-sirt" class="bolge"><polygon points="110,103 167,103 185,150 178,166 100,166 93,150"/></g>
+  <g id="bel-sag" class="bolge"><polygon points="98,166 136,166 133,227 78,227 80,185"/></g>
+  <g id="bel-sol" class="bolge"><polygon points="140,166 178,166 176,185 198,227 143,227"/></g>
+  <g id="dirsek-sag" class="bolge"><polygon points="60,134 98,140 92,184 48,180"/></g>
+  <g id="dirsek-sol" class="bolge"><polygon points="177,140 215,134 228,180 184,184"/></g>
+  <g id="elbilegi-sag" class="bolge"><polygon points="50,215 92,218 90,256 44,252"/></g>
+  <g id="elbilegi-sol" class="bolge"><polygon points="184,218 226,215 232,252 186,256"/></g>
+  <g id="diz-sag" class="bolge"><polygon points="80,289 135,289 130,339 85,339"/></g>
+  <g id="diz-sol" class="bolge"><polygon points="141,289 196,289 191,339 146,339"/></g>
+</svg>

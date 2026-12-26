@@ -1,0 +1,17 @@
+/*
+ * Plan yazdırma stilleri.
+ * Ayrıntılı yazdırma düzeni Faz 7'de tamamlanacaktır.
+ */
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .site-header,
+  .site-footer,
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nerede Ağrıyor? — 4 Dakikalık Mikro-Hareket Planı</title>
+  <meta name="description" content="Masa başı çalışanlar için ağrı bölgesine, tipine ve süresine göre 4 dakikalık kişisel mikro-hareket planı.">
+
+  <!-- Favicon referansları (dosyalar assets/favicon/ klasörüne sonra eklenecek) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+
+  <!-- Google Fonts: Manrope (başlık) ve Inter (gövde) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Stil dosyaları -->
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/app.css">
+  <link rel="stylesheet" href="styles/print.css" media="print">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">İçeriğe atla</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#giris" class="brand" id="brand-home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="brand-icon" aria-hidden="true">
+          <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/>
+        </svg>
+        <span>Nerede Ağrıyor?</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Ana gezinme">
+        <button type="button" class="nav-link-btn" id="nav-tracking-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+          <span>Takip</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="app-main">
+    <!-- Ekran okuyucu için canlı bildirim alanı -->
+    <div id="aria-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- 1. GİRİŞ EKRANI -->
+    <section id="screen-giris" class="screen is-active" aria-labelledby="intro-title">
+      <div class="intro-layout">
+        <div class="intro-lead-block">
+          <p class="intro-kicker">Masa başı çalışanlar için kısa mola rehberi</p>
+          <h1 id="intro-title" class="intro-title">Ağrıyan yeri seç, 4 dakikalık planını al.</h1>
+          <p class="intro-description">
+            İnsan silüeti üzerinde ağrıyan bölgeyi tıkla, ağrı tipini ve süresini işaretle.
+            40 dakikalık videolar arasında kaybolmadan hemen uygulayabileceğin 3 hareket gör.
+          </p>
+        </div>
+
+        <div class="intro-actions">
+          <button type="button" class="btn btn-primary" id="btn-start">
+            <span>Başla</span>
+          </button>
+          <a href="?s=a" class="btn-link" id="link-sample-plan">Örnek planı gör</a>
+        </div>
+
+        <div class="intro-outcomes" aria-label="Nasıl çalışır ve ne elde edersin">
+          <div class="outcome-item">
+            <span class="outcome-label">1. Bölgeni işaretle</span>
+            <p class="outcome-text">En fazla 3 bölge seç. Klavye veya dokunmatik ekranla kolayca işaretle.</p>
+          </div>
+          <div class="outcome-item">
+            <span class="outcome-label">2. Ağrını kısaca tarif et</span>
+            <p class="outcome-text">Tipini, ne zamandır sürdüğünü ve uyarı gerektiren durumları belirt.</p>
+          </div>
+          <div class="outcome-item">
+            <span class="outcome-label">3. Hemen uygula</span>
+            <p class="outcome-text">Adım adım 3 hareket, toplam süre, alternatif seçimi ve 7 günlük takip şeridi al.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BÖLGE SEÇİMİ EKRANI (Faz 2'de doldurulacak) -->
+    <section id="screen-bolge" class="screen" aria-labelledby="region-title"></section>
+
+    <!-- 3. SORULAR EKRANI (Faz 4-5'te doldurulacak) -->
+    <section id="screen-sorular" class="screen" aria-labelledby="questions-title"></section>
+
+    <!-- 4. PLAN EKRANI (Faz 5'te doldurulacak) -->
+    <section id="screen-plan" class="screen" aria-labelledby="plan-title"></section>
+
+    <!-- 5. TAKİP EKRANI (Faz 5'te doldurulacak) -->
+    <section id="screen-takip" class="screen" aria-labelledby="tracking-title"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note">Tıbbi tavsiye değildir.</p>
+      <p>BİLP2135 Web II final projesi · Tamamen tarayıcında çalışır.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+/*
+ * Design tokens — "Nerede Ağrıyor?"
+ * Tüm renk, boşluk, punto ölçeği, yarıçap ve gölge değerleri tek merkezde tutulur.
+ * Bileşenlerde doğrudan hex veya sabit piksel yerine bu değişkenler kullanılır.
+ */
+
+:root {
+  /* Renk paleti: nötr krem zemin, koyu metin, tek vurgu rengi */
+  --color-bg: #f7f5f1;
+  --color-surface: #ffffff;
+  --color-surface-muted: #efece6;
+  --color-border: #d9d4cb;
+  --color-border-strong: #b9b3a9;
+
+  --color-text: #1c1b18;
+  --color-text-secondary: #4a4740;
+  --color-text-muted: #5c574f; /* #f7f5f1 üstünde kontrast >= 6.4:1 */
+
+  /* Tek ana vurgu rengi */
+  --color-accent: #0f6b5c;
+  --color-accent-hover: #0b5246;
+  --color-accent-soft: #e6f2ef;
+  --color-on-accent: #ffffff;
+
+  /* Gövde SVG renkleri */
+  --color-body-silhouette: #d6d2cb;
+  --color-body-region: #b9b3a9;
+  --color-body-region-hover: #8e9e99;
+
+  /* Uyarı ve hata renkleri (uyarı turuncusu sadece bantta öne çıkar) */
+  --color-warn: #b45309;
+  --color-warn-bg: #fef3c7;
+  --color-warn-text: #78350f;
+
+  --color-danger: #b91c1c;
+  --color-danger-bg: #fef2f2;
+  --color-danger-text: #7f1d1d;
+
+  /* Tipografi */
+  --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Punto ölçeği */
+  --text-xs: 0.8125rem;   /* 13px */
+  --text-sm: 0.9375rem;   /* 15px */
+  --text-base: 1.0625rem; /* 17px */
+  --text-lg: 1.25rem;     /* 20px */
+  --text-xl: 1.5rem;      /* 24px */
+  --text-title: 2rem;     /* 32px */
+
+  /* Satır yükseklikleri */
+  --leading-tight: 1.2;
+  --leading-body: 1.6;
+
+  /* Boşluk ölçeği (4px tabanlı) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.5rem;   /* 24px */
+  --space-6: 2rem;     /* 32px */
+  --space-7: 2.5rem;   /* 40px */
+  --space-8: 3.5rem;   /* 56px */
+
+  /* Köşe yarıçapı */
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+
+  /* Gölge: neredeyse yok */
+  --shadow-subtle: 0 1px 2px rgba(28, 27, 24, 0.04);
+
+  /* Genişlik ve dokunma hedefi */
+  --container-max: 1040px;
+  --touch-target: 44px;
+
+  /* Geçiş süresi */
+  --transition-fast: 160ms ease;
+  --transition-screen: 220ms ease;
+}
