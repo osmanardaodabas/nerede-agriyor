@@ -7,18 +7,18 @@ import { REGION_LABELS } from "./state.js";
 
 /* 12 bölge poligonu (DOM / Tab sırası: yukarıdan aşağıya, sağdan sola) */
 export const REGION_POLYGONS = [
-  { id: "boyun", points: "112,98 148,98 152,136 108,136" },
-  { id: "omuz-sag", points: "130,134 112,136 84,142 56,158 52,182 64,192 130,192" },
-  { id: "omuz-sol", points: "130,134 148,136 176,142 204,158 208,182 196,192 130,192" },
-  { id: "ust-sirt", points: "92,192 168,192 162,262 156,300 104,300 98,262" },
-  { id: "bel-sag", points: "104,300 130,300 130,430 98,430 94,360" },
-  { id: "bel-sol", points: "130,300 156,300 166,360 162,430 130,430" },
-  { id: "dirsek-sag", points: "64,192 92,198 88,300 54,294" },
-  { id: "dirsek-sol", points: "168,198 196,192 206,294 172,300" },
-  { id: "elbilegi-sag", points: "54,294 88,300 86,400 56,394" },
-  { id: "elbilegi-sol", points: "172,300 206,294 204,394 174,400" },
-  { id: "diz-sag", points: "100,430 130,430 128,620 132,672 96,672 104,620" },
-  { id: "diz-sol", points: "130,430 160,430 156,620 164,672 128,672 132,620" }
+  { id: "boyun", points: "108,84 132,84 136,110 104,110" },
+  { id: "omuz-sag", points: "120,106 106,108 92,113 78,124 69,138 67,152 78,158 120,158" },
+  { id: "omuz-sol", points: "120,106 134,108 148,113 162,124 171,138 173,152 162,158 120,158" },
+  { id: "ust-sirt", points: "88,158 152,158 148,200 144,250 96,250 92,200" },
+  { id: "bel-sag", points: "96,250 120,250 120,330 88,330 86,290" },
+  { id: "bel-sol", points: "120,250 144,250 154,290 152,330 120,330" },
+  { id: "dirsek-sag", points: "68,152 88,160 86,240 64,236" },
+  { id: "dirsek-sol", points: "152,160 172,152 176,236 154,240" },
+  { id: "elbilegi-sag", points: "64,236 86,240 86,318 82,344 68,340 62,314" },
+  { id: "elbilegi-sol", points: "154,240 176,236 178,314 172,340 158,344 154,318" },
+  { id: "diz-sag", points: "88,330 120,330 120,430 114,500 116,520 96,520 98,500 94,430" },
+  { id: "diz-sol", points: "120,330 152,330 146,430 144,500 144,520 124,520 126,500 120,430" }
 ];
 
 /**
@@ -45,11 +45,11 @@ export function buildBodySvgMarkup() {
     <svg
       class="body-svg"
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 260 760"
+      viewBox="0 0 240 545"
       role="group"
       aria-label="Ağrı bölgesi seçimi"
     >
-      <g class="govde-kafa" aria-hidden="true"><ellipse cx="130" cy="62" rx="32" ry="42"/></g>
+      <g class="govde-kafa" aria-hidden="true"><ellipse cx="120" cy="56" rx="25" ry="34"/></g>
       ${regionMarkup}
     </svg>
   `;

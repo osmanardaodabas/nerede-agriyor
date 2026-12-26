@@ -9,7 +9,7 @@ Bu dosya, **Nerede Ağrıyor?** geliştirilirken alınan temel kararları ve kı
 - **Saf `js/plan.js` modülü:** Puanlama, kontrendike filtreleme ve güvenlik bayrakları DOM'a dokunmaz; Node üzerinden doğrudan test edilebilir.
 
 ## Gövde SVG ve Etkileşim
-- **Tek inline SVG (`js/govde.js`):** Tıklanamayan kafa parçası ve gövdeyi boşluksuz dolduran 12 bölge poligonu tek `viewBox` (`0 0 260 760`) içinde inline basılır. Ek ağ isteği oluşmaz ve her `<g>` poligonu klavye ve CSS ile doğrudan kontrol edilir.
+- **Tek inline SVG (`js/govde.js`):** Tıklanamayan kafa parçası ve gövdeyi boşluksuz dolduran 12 bölge poligonu tek `viewBox` (`0 0 240 545`) içinde inline basılır. Ek ağ isteği oluşmaz ve her `<g>` poligonu klavye ve CSS ile doğrudan kontrol edilir.
 - **Taşmasız bölge döşemesi:** Poligonlar gövde sınırları içinde düzenli kenarlarla birbirine yaslanır; seçili olmayan bölgeler soluklaşır, seçili bölge vurgu rengiyle ayrışır.
 - **En fazla 3 bölge sınırı:** Kullanıcı 4. bölgeyi seçtiğinde en eski seçim düşürülür. Böylece plan odaklanmış ve 4 dakika sınırına yakın kalır.
 - **Önden görünüm kuralı:** `-sag` id'leri görüntünün sol tarafındadır; bu bilgi hem gövde altında hem `aria-label` metinlerinde açıkça verilir.
