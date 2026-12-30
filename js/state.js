@@ -6,7 +6,7 @@
 export const MAX_REGIONS = 3;
 
 /*
- * 13 bölge id'sinin kullanıcıya gösterilen Türkçe adları.
+ * 17 bölge id'sinin kullanıcıya gösterilen Türkçe adları.
  * Görünüm önden olduğu için "-sag" görüntünün sol tarafına karşılık gelir.
  */
 export const REGION_LABELS = {
@@ -21,8 +21,12 @@ export const REGION_LABELS = {
   "dirsek-sol": "Sol dirsek",
   "elbilegi-sag": "Sağ el bileği",
   "elbilegi-sol": "Sol el bileği",
+  "el-sag": "Sağ el",
+  "el-sol": "Sol el",
   "diz-sag": "Sağ diz",
-  "diz-sol": "Sol diz"
+  "diz-sol": "Sol diz",
+  "ayak-sag": "Sağ ayak",
+  "ayak-sol": "Sol ayak"
 };
 
 export const state = {

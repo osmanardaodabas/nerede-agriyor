@@ -686,5 +686,197 @@
     ],
     "kontrendike": [],
     "alternatif_id": "bas-1"
+  },
+  {
+    "id": "el-sag-1",
+    "ad": "Parmak açma",
+    "bolge": "el-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sağ elinin parmaklarını iyice aç.",
+    "adimlar": [
+      "Avucunu masaya koy.",
+      "Parmaklarını olabildiğince aç.",
+      "5 saniye tut, gevşet."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "el-sag-2"
+  },
+  {
+    "id": "el-sag-2",
+    "ad": "Yumruk açma",
+    "bolge": "el-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sağ elini yumruk yapıp yavaşça aç.",
+    "adimlar": [
+      "Elini gevşek bir yumruk yap.",
+      "Parmakları tek tek aç.",
+      "10 tekrar yap, hızlanma."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "el-sag-1"
+  },
+  {
+    "id": "el-sag-3",
+    "ad": "Başparmak germe",
+    "bolge": "el-sag",
+    "tipler": ["sertlik"],
+    "sure_sn": 40,
+    "seviye": "orta",
+    "tarif": "Sağ başparmağını avucunun içine doğru yavaşça çek.",
+    "adimlar": [
+      "Sağ elini öne uzat.",
+      "Başparmağı avuca doğru bük.",
+      "10 saniye tut, bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "el-sag-1"
+  },
+  {
+    "id": "el-sol-1",
+    "ad": "Parmak açma",
+    "bolge": "el-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sol elinin parmaklarını iyice aç.",
+    "adimlar": [
+      "Avucunu masaya koy.",
+      "Parmaklarını olabildiğince aç.",
+      "5 saniye tut, gevşet."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "el-sol-2"
+  },
+  {
+    "id": "el-sol-2",
+    "ad": "Yumruk açma",
+    "bolge": "el-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sol elini yumruk yapıp yavaşça aç.",
+    "adimlar": [
+      "Elini gevşek bir yumruk yap.",
+      "Parmakları tek tek aç.",
+      "10 tekrar yap, hızlanma."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "el-sol-1"
+  },
+  {
+    "id": "el-sol-3",
+    "ad": "Başparmak germe",
+    "bolge": "el-sol",
+    "tipler": ["sertlik"],
+    "sure_sn": 40,
+    "seviye": "orta",
+    "tarif": "Sol başparmağını avucunun içine doğru yavaşça çek.",
+    "adimlar": [
+      "Sol elini öne uzat.",
+      "Başparmağı avuca doğru bük.",
+      "10 saniye tut, bırak."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "el-sol-1"
+  },
+  {
+    "id": "ayak-sag-1",
+    "ad": "Ayak bileği çevirme",
+    "bolge": "ayak-sag",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sağ ayağını yerden kaldırıp bilekten daire çizdir.",
+    "adimlar": [
+      "Sandalye kenarına otur.",
+      "Sağ ayağını kaldır.",
+      "Yavaş daireler çiz, yön değiştir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ayak-sag-2"
+  },
+  {
+    "id": "ayak-sag-2",
+    "ad": "Ayak parmak kaldırma",
+    "bolge": "ayak-sag",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 40,
+    "seviye": "orta",
+    "tarif": "Sağ ayak parmaklarını yerden kaldırıp indir.",
+    "adimlar": [
+      "Ayaklarını yere bas.",
+      "Parmaklarını yukarı kaldır.",
+      "2 saniye tut, indir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ayak-sag-1"
+  },
+  {
+    "id": "ayak-sag-3",
+    "ad": "Baldır germe",
+    "bolge": "ayak-sag",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 40,
+    "seviye": "orta",
+    "tarif": "Sağ bacağını öne uzatıp ayağını kendine çek.",
+    "adimlar": [
+      "Sandalye kenarına otur.",
+      "Sağ bacağını öne uzat.",
+      "Ayak ucunu kendine çek, 15 saniye tut."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ayak-sag-1"
+  },
+  {
+    "id": "ayak-sol-1",
+    "ad": "Ayak bileği çevirme",
+    "bolge": "ayak-sol",
+    "tipler": ["sertlik", "uyusma"],
+    "sure_sn": 40,
+    "seviye": "nazik",
+    "tarif": "Sol ayağını yerden kaldırıp bilekten daire çizdir.",
+    "adimlar": [
+      "Sandalye kenarına otur.",
+      "Sol ayağını kaldır.",
+      "Yavaş daireler çiz, yön değiştir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ayak-sol-2"
+  },
+  {
+    "id": "ayak-sol-2",
+    "ad": "Ayak parmak kaldırma",
+    "bolge": "ayak-sol",
+    "tipler": ["sertlik", "zonklama"],
+    "sure_sn": 40,
+    "seviye": "orta",
+    "tarif": "Sol ayak parmaklarını yerden kaldırıp indir.",
+    "adimlar": [
+      "Ayaklarını yere bas.",
+      "Parmaklarını yukarı kaldır.",
+      "2 saniye tut, indir."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ayak-sol-1"
+  },
+  {
+    "id": "ayak-sol-3",
+    "ad": "Baldır germe",
+    "bolge": "ayak-sol",
+    "tipler": ["sertlik", "yanma"],
+    "sure_sn": 40,
+    "seviye": "orta",
+    "tarif": "Sol bacağını öne uzatıp ayağını kendine çek.",
+    "adimlar": [
+      "Sandalye kenarına otur.",
+      "Sol bacağını öne uzat.",
+      "Ayak ucunu kendine çek, 15 saniye tut."
+    ],
+    "kontrendike": [],
+    "alternatif_id": "ayak-sol-1"
   }
 ]
