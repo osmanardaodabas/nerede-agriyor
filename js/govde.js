@@ -11,9 +11,8 @@ const SILUET_D = "m 117.13508,349.79017 c -0.25572,-0.1695 -0.83172,-0.23515 -1.
 /*
  * BBox kırpılmış kadraj: viewBox="74 12 128 345" (x=82.77..193.68, y=18.57..350.01, cx=138.23)
  * -sag görüntünün sol yarısı (x <= 138), -sol sağ yarısıdır (x >= 138).
- * bel bandı kasıkta (y=201) biter, omuz bandı daraltıldı (x=80..104 / 172..196).
- * bel/dirsek çakışmasını sıfırlamak için y=164..180 sınırı x=102 / x=174 yapıldı;
- * el-sol son noktası 174,217 olarak düzeltildi.
+ * bel bandı y=197'de (kasık üstünde) biter; dış kenar y=184'ten sonra 100/176'ya taşarak
+ * bileğe (x=97.2 / 179.2) değmeden gövde eğrisini (x=106 / 170.4) tam izler.
  * DOM sırası: bas, boyun, omuz-sag, omuz-sol, ust-sirt, bel-sag, bel-sol,
  * dirsek-sag, dirsek-sol, elbilegi-sag, elbilegi-sol, el-sag, el-sol,
  * diz-sag, diz-sol, ayak-sag, ayak-sol.
@@ -24,23 +23,23 @@ const REGION_AREAS = [
   { id: "omuz-sag",     points: "80,73 104,73 104,113 80,113" },
   { id: "omuz-sol",     points: "172,73 196,73 196,113 172,113" },
   { id: "ust-sirt",     points: "104,73 172,73 172,164 104,164" },
-  { id: "bel-sag",      points: "102,164 138,164 138,201 102,201" },
-  { id: "bel-sol",      points: "138,164 174,164 174,201 138,201" },
+  { id: "bel-sag",      points: "102,164 138,164 138,197 100,197 100,184 102,184" },
+  { id: "bel-sol",      points: "138,164 174,164 174,184 176,184 176,197 138,197" },
   { id: "dirsek-sag",   points: "80,113 104,113 104,164 102,164 102,180 80,180" },
   { id: "dirsek-sol",   points: "172,113 196,113 196,180 174,180 174,164 172,164" },
-  { id: "elbilegi-sag", points: "80,180 102,180 102,199 80,199" },
-  { id: "elbilegi-sol", points: "174,180 196,180 196,199 174,199" },
-  { id: "el-sag",       points: "80,199 102,199 102,217 80,217" },
-  { id: "el-sol",       points: "174,199 196,199 196,217 174,217" },
-  { id: "diz-sag",      points: "102,201 138,201 138,332 80,332 80,217 102,217" },
-  { id: "diz-sol",      points: "138,201 174,201 174,217 196,217 196,332 138,332" },
+  { id: "elbilegi-sag", points: "80,180 102,180 102,184 100,184 100,199 80,199" },
+  { id: "elbilegi-sol", points: "174,180 196,180 196,199 176,199 176,184 174,184" },
+  { id: "el-sag",       points: "80,199 100,199 100,217 80,217" },
+  { id: "el-sol",       points: "176,199 196,199 196,217 176,217" },
+  { id: "diz-sag",      points: "100,197 138,197 138,332 80,332 80,217 100,217" },
+  { id: "diz-sol",      points: "138,197 176,197 176,217 196,217 196,332 138,332" },
   { id: "ayak-sag",     points: "80,332 138,332 138,351 80,351" },
   { id: "ayak-sol",     points: "138,332 196,332 196,351 138,351" }
 ];
 
 const JOINT_LINES = [
   [118, 57, 158, 57], [100, 73, 176, 73], [104, 73, 104, 113], [172, 73, 172, 113],
-  [100, 164, 176, 164], [80, 199, 102, 199], [174, 199, 196, 199], [96, 201, 180, 201],
+  [100, 164, 176, 164], [80, 199, 100, 199], [176, 199, 196, 199], [100, 197, 176, 197],
   [90, 332, 186, 332], [138, 164, 138, 351]
 ];
 
