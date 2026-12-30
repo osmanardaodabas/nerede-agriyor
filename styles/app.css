@@ -367,7 +367,7 @@
 .body-svg .siluet { fill: #d6d1c6; stroke: #bdb7aa; stroke-width: 1.4; }
 .body-svg .bolge { cursor: pointer; outline: none; }
 .body-svg .bolge-alan { fill: transparent; pointer-events: all; transition: fill 120ms ease; }
-.body-svg .eklemler line { stroke: #f7f5f1; stroke-width: 1.6; pointer-events: none; }
+.body-svg .eklemler line { stroke: #f7f5f1; stroke-width: 1.3; pointer-events: none; }
 .body-svg.has-selection .bolge:not(.is-selected) .bolge-alan { fill: rgba(217, 212, 201, .55); }
 .body-svg .bolge:hover .bolge-alan { fill: rgba(15, 107, 92, .30); }
 .body-svg .bolge.is-selected .bolge-alan { fill: #0f6b5c; }
@@ -503,7 +503,7 @@
   }
 
   .body-svg-host {
-    max-width: 180px;
+    max-width: 165px;
   }
 }
 
