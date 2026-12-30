@@ -337,7 +337,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-6);
-  align-items: center;
+  align-items: start;
 }
 
 .body-panel {
@@ -347,7 +347,7 @@
   width: fit-content;
   max-width: 100%;
   margin-inline: auto;
-  padding: var(--space-2) var(--space-3);
+  padding: var(--space-2);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -372,9 +372,9 @@
 .body-svg .bolge-alan { fill: transparent; pointer-events: all; transition: fill 120ms ease; }
 .body-svg .eklemler line { stroke: #f1eee7; stroke-width: 1.1; pointer-events: none; }
 .body-svg.has-selection .bolge:not(.is-selected) .bolge-alan { fill: rgba(217, 212, 201, .55); }
-.body-svg .bolge:hover .bolge-alan { fill: rgba(15, 107, 92, .30); }
-.body-svg .bolge.is-selected .bolge-alan { fill: #0f6b5c; }
-.body-svg .bolge:focus-visible .bolge-alan { fill: rgba(15, 107, 92, .42); }
+.body-svg .bolge:hover .bolge-alan { fill: rgba(15, 107, 92, 0.28); }
+.body-svg .bolge.is-selected .bolge-alan { fill: rgba(15, 107, 92, 0.55); stroke: #0f6b5c; stroke-width: 1.5; }
+.body-svg .bolge:focus-visible .bolge-alan { fill: rgba(15, 107, 92, 0.32); stroke: #1d1d1b; stroke-width: 2.5; }
 
 .body-caption {
   font-size: var(--text-xs);
@@ -454,9 +454,9 @@
   min-height: var(--touch-target);
   padding: 0 0 0 var(--space-4);
   border-radius: var(--radius-pill);
-  background-color: var(--color-accent-soft);
+  background: rgba(15, 107, 92, 0.12);
   color: var(--color-accent-hover);
-  border: 1px solid var(--color-accent);
+  border: 1px solid #0f6b5c;
   font-size: var(--text-sm);
   font-weight: 600;
 }
@@ -513,7 +513,7 @@
   .region-layout {
     grid-template-columns: auto minmax(0, 520px);
     justify-content: center;
-    align-items: center;
+    align-items: start;
     gap: var(--space-7);
   }
 
