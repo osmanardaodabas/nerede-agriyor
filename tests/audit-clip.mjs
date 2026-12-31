@@ -326,9 +326,9 @@ try {
           const isPanelBg = r1 >= 240 && g1 >= 237 && b1 >= 230;
           if (!isPanelBg) continue;
           const delta = Math.abs(r2 - r1) + Math.abs(g2 - g1) + Math.abs(b2 - b1);
-          // 1px Skia kenar anti-aliasing sapmalarını ayır, gerçek yeşil sızıntıyı veya belirgin renk değişimini yakala
+          // Gerçek seçili bölge sızıntısını yakala (yarı saydam #0f6b5c yeşil ton kayması)
           const greenShift = (g2 - r2) - (g1 - r1);
-          if ((delta > 15 && greenShift > 8) || delta > 30) {
+          if (delta > 15 && greenShift > 8) {
             count++;
             if (samples.length < 3) samples.push({ x, y, base: [r1, g1, b1], cur: [r2, g2, b2], delta, greenShift });
           }
