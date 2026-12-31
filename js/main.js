@@ -97,6 +97,8 @@ function handleToggleRegion(regionId) {
   if (result.action === "added") {
     if (result.removedId) {
       announce(`${label} seçildi. En fazla 3 bölge seçilebilir; ${REGION_LABELS[result.removedId]} çıkarıldı.`);
+    } else if (state.selectedRegions.length === 3) {
+      announce(`${label} seçildi. En fazla 3 bölge seçebilirsin. Yeni bir bölge seçersen en eski seçim çıkarılır.`);
     } else {
       announce(`${label} seçildi.`);
     }

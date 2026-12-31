@@ -95,6 +95,11 @@ export function toggleRegion(regionId) {
   }
 
   state.selectedRegions.push(regionId);
+
+  if (!removedId && state.selectedRegions.length === MAX_REGIONS) {
+    state.regionWarning = `En fazla ${MAX_REGIONS} bölge seçebilirsin. Yeni bir bölge seçersen en eski seçim çıkarılır.`;
+  }
+
   return { action: "added", removedId };
 }
 
