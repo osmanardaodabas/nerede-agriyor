@@ -23,8 +23,8 @@ export const REGION_LABELS = {
   "elbilegi-sol": "Sol el bileği",
   "el-sag": "Sağ el",
   "el-sol": "Sol el",
-  "diz-sag": "Sağ diz",
-  "diz-sol": "Sol diz",
+  "bacak-sag": "Sağ bacak",
+  "bacak-sol": "Sol bacak",
   "ayak-sag": "Sağ ayak",
   "ayak-sol": "Sol ayak"
 };

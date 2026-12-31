@@ -15,7 +15,7 @@ const SILUET_D = "m 117.13508,349.79017 c -0.25572,-0.1695 -0.83172,-0.23515 -1.
  * bileğe (x=97.2 / 179.2) değmeden gövde eğrisini (x=106 / 170.4) tam izler.
  * DOM sırası: bas, boyun, omuz-sag, omuz-sol, ust-sirt, bel-sag, bel-sol,
  * dirsek-sag, dirsek-sol, elbilegi-sag, elbilegi-sol, el-sag, el-sol,
- * diz-sag, diz-sol, ayak-sag, ayak-sol.
+ * bacak-sag, bacak-sol, ayak-sag, ayak-sol.
  */
 const REGION_AREAS = [
   { id: "bas",          points: "80,19 196,19 196,57 80,57" },
@@ -31,8 +31,8 @@ const REGION_AREAS = [
   { id: "elbilegi-sol", points: "172,180 196,180 196,199 172,199" },
   { id: "el-sag",       points: "80,199 104,199 104,217 80,217" },
   { id: "el-sol",       points: "172,199 196,199 196,217 172,217" },
-  { id: "diz-sag",      points: "104,197 120,200 138,201 138,332 80,332 80,217 104,217" },
-  { id: "diz-sol",      points: "172,197 156,200 138,201 138,332 196,332 196,217 172,217" },
+  { id: "bacak-sag",    points: "104,197 120,200 138,201 138,332 80,332 80,217 104,217" },
+  { id: "bacak-sol",    points: "172,197 156,200 138,201 138,332 196,332 196,217 172,217" },
   { id: "ayak-sag",     points: "80,332 138,332 138,351 80,351" },
   { id: "ayak-sol",     points: "138,332 196,332 196,351 138,351" }
 ];

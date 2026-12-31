@@ -544,9 +544,9 @@
     "alternatif_id": "elbilegi-sol-1"
   },
   {
-    "id": "diz-sag-1",
+    "id": "bacak-sag-1",
     "ad": "Baldır germe (sağ)",
-    "bolge": "diz-sag",
+    "bolge": "bacak-sag",
     "tipler": ["sertlik", "yanma"],
     "sure_sn": 50,
     "seviye": "nazik",
@@ -557,12 +557,12 @@
       "20 saniye bekle, gevşe."
     ],
     "kontrendike": [],
-    "alternatif_id": "diz-sag-2"
+    "alternatif_id": "bacak-sag-2"
   },
   {
-    "id": "diz-sag-2",
-    "ad": "Otururken sağ diz uzatma",
-    "bolge": "diz-sag",
+    "id": "bacak-sag-2",
+    "ad": "Otururken sağ bacak uzatma",
+    "bolge": "bacak-sag",
     "tipler": ["sertlik", "uyusma"],
     "sure_sn": 50,
     "seviye": "nazik",
@@ -573,12 +573,12 @@
       "3 saniye tut, kontrolle indir."
     ],
     "kontrendike": [],
-    "alternatif_id": "diz-sag-3"
+    "alternatif_id": "bacak-sag-3"
   },
   {
-    "id": "diz-sag-3",
+    "id": "bacak-sag-3",
     "ad": "Sağ üst bacak germe",
-    "bolge": "diz-sag",
+    "bolge": "bacak-sag",
     "tipler": ["sertlik", "zonklama"],
     "sure_sn": 60,
     "seviye": "orta",
@@ -589,12 +589,12 @@
       "Dizini diğer dizinin hizasında 20 saniye tut."
     ],
     "kontrendike": ["uyusma"],
-    "alternatif_id": "diz-sag-2"
+    "alternatif_id": "bacak-sag-2"
   },
   {
-    "id": "diz-sol-1",
+    "id": "bacak-sol-1",
     "ad": "Baldır germe (sol)",
-    "bolge": "diz-sol",
+    "bolge": "bacak-sol",
     "tipler": ["sertlik", "yanma"],
     "sure_sn": 50,
     "seviye": "nazik",
@@ -605,12 +605,12 @@
       "20 saniye bekle, yavaşça doğrul."
     ],
     "kontrendike": [],
-    "alternatif_id": "diz-sol-2"
+    "alternatif_id": "bacak-sol-2"
   },
   {
-    "id": "diz-sol-2",
-    "ad": "Otururken sol diz uzatma",
-    "bolge": "diz-sol",
+    "id": "bacak-sol-2",
+    "ad": "Otururken sol bacak uzatma",
+    "bolge": "bacak-sol",
     "tipler": ["sertlik", "uyusma"],
     "sure_sn": 50,
     "seviye": "nazik",
@@ -621,12 +621,12 @@
       "3 saniye bekleyip yumuşakça indir."
     ],
     "kontrendike": [],
-    "alternatif_id": "diz-sol-3"
+    "alternatif_id": "bacak-sol-3"
   },
   {
-    "id": "diz-sol-3",
+    "id": "bacak-sol-3",
     "ad": "Sol üst bacak germe",
-    "bolge": "diz-sol",
+    "bolge": "bacak-sol",
     "tipler": ["sertlik", "zonklama"],
     "sure_sn": 60,
     "seviye": "orta",
@@ -637,7 +637,7 @@
       "Belini çukurlaştırmadan 20 saniye tut."
     ],
     "kontrendike": ["uyusma"],
-    "alternatif_id": "diz-sol-2"
+    "alternatif_id": "bacak-sol-2"
   },
   {
     "id": "bas-1",
