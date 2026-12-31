@@ -28,7 +28,7 @@ Masa başı çalışan biri, ekrandaki insan silüeti üzerinde ağrıyan bölge
 - **Klavye:** 17 bölgenin tamamı `tabindex="0"`, `role="button"`, `aria-pressed` ve `aria-label` taşır; `Tab`/`Shift+Tab` ile gezilir, `Enter`/`Space` ile seçilir, `Esc` ile bir önceki ekrana dönülür.
 - **Canlı duyurular (`aria-live`):** Bölge ekleme/çıkarma, doğrulama hataları, plan oluşumu ve bölge sayacı ekran okuyucuya duyurulur; geçişlerde odak hedef `h2` başlığına taşınır.
 - **Kontrast:** Krem zemin (`#f7f5f1`) üzerinde koyu metin (`#1c1b18`) ve tek vurgu rengi (`#0f6b5c`) ile temel renk çiftleri 4.5:1 üzerindedir.
-- **Dokunma hedefi ve hareket tercihi:** Etkileşimli kontroller en az `44px` dokunma hedefine sahiptir; `prefers-reduced-motion` ayarında animasyon ve geçişler kapanır.
+- **Dokunma hedefi ve hareket tercihi:** Etkileşimli kontroller en az `44px` dokunma hedefine sahiptir; `prefers-reduced-motion` ayarında animasyon ve geçişler kapanır. Silüet dışına taşan şeffaf bir dokunma katmanı, küçük bölgelerde (el, ayak, boyun) dokunma hedefini 44px'e çıkarır; görünür dolgu değişmez.
 
 ## Teknik yapı
 
@@ -56,6 +56,8 @@ docs/
   DENEME-KAYDI.md       Kullanıcı testi kaydı şablonu ve ajan koşu kayıtları
   once.png              Önce karşılaştırma görseli (208b561, 1040×680)
   sonra.png             Sonra karşılaştırma görseli (güncel hâl, 1040×680)
+  deneme-2-once.png     Deneme 2 mobil önce görseli (208b561, 360×740)
+  deneme-2-sonra.png    Deneme 2 mobil sonra görseli (güncel hâl, 360×740)
 tests/
   audit-clip.mjs        clipPath, 5px ızgara ve piksel sızıntı regresyon testi
   README.md             Test betikleri çalıştırma rehberi
