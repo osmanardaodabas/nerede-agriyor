@@ -358,8 +358,8 @@
 }
 
 .body-svg-host {
-  width: 160px;
-  max-width: 160px;
+  width: 150px;
+  max-width: 150px;
   aspect-ratio: 128 / 345;
   margin-inline: auto;
 }
@@ -370,7 +370,7 @@
 .body-svg .siluet-cizgi { fill: none; stroke: #bdb7aa; stroke-width: 1.4; pointer-events: none; }
 .body-svg .bolge { cursor: pointer; outline: none; }
 .body-svg .bolge-alan { fill: transparent; pointer-events: all; transition: fill 120ms ease; }
-.body-svg .eklemler line { stroke: #f1eee7; stroke-width: 1.1; pointer-events: none; }
+.body-svg .eklemler line { stroke: #e9e5dd; stroke-width: 1.1; pointer-events: none; }
 .body-svg.has-selection .bolge:not(.is-selected) .bolge-alan { fill: rgba(217, 212, 201, .55); }
 .body-svg .bolge:hover .bolge-alan { fill: rgba(15, 107, 92, 0.28); }
 .body-svg .bolge.is-selected .bolge-alan { fill: rgba(15, 107, 92, 0.55); stroke: #0f6b5c; stroke-width: 1.5; }
@@ -403,11 +403,25 @@
   box-shadow: var(--shadow-subtle);
 }
 
+.selected-box-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
 .selected-box-title {
   font-family: var(--font-heading);
   font-size: var(--text-sm);
   font-weight: 700;
   color: var(--color-text-secondary);
+}
+
+.region-counter {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  white-space: nowrap;
 }
 
 /* 3 hücreli seçim ilerleme çubuğu */
@@ -509,6 +523,16 @@
   gap: var(--space-2);
 }
 
+.next-hint {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  color: var(--color-text-muted);
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: 420px;
+}
+
 @media (min-width: 768px) {
   .region-layout {
     grid-template-columns: auto minmax(0, 520px);
@@ -518,8 +542,8 @@
   }
 
   .body-svg-host {
-    width: 190px;
-    max-width: 190px;
+    width: 170px;
+    max-width: 170px;
   }
 }
 

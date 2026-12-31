@@ -87,7 +87,6 @@ export function renderRegionScreen(handlers) {
     <div class="step-header">
       <div class="step-meta">
         <span>Adım 1 / 2 · Bölge seçimi</span>
-        <span id="region-counter">0 / ${MAX_REGIONS} seçili</span>
       </div>
       <h2 id="region-title" tabindex="-1">Nerede ağrı hissediyorsun?</h2>
       <p class="step-subtitle">Silüet üzerinde ağrıyan bölgeye tıkla veya klavyeyle Tab + Enter kullan.</p>
@@ -101,7 +100,10 @@ export function renderRegionScreen(handlers) {
 
       <div class="side-panel">
         <div class="selected-box">
-          <p class="selected-box-title">Seçtiğin bölgeler (en fazla ${MAX_REGIONS})</p>
+          <div class="selected-box-header">
+            <p class="selected-box-title">Seçtiğin bölgeler (en fazla ${MAX_REGIONS})</p>
+            <span id="region-counter" class="region-counter" aria-live="polite">0 / ${MAX_REGIONS} seçili</span>
+          </div>
           <div class="selection-progress" id="selection-progress" aria-hidden="true">
             <span class="selection-progress-cell"></span>
             <span class="selection-progress-cell"></span>
@@ -123,6 +125,8 @@ export function renderRegionScreen(handlers) {
           </div>
           <p id="region-error" class="inline-error" role="alert" hidden></p>
         </div>
+
+        <div class="next-hint">Seçtiğin bölgeler ağrı tipine göre 3 harekete dönüşür. Plan 4 dakikadan uzun sürmez, tıbbi tavsiye değildir.</div>
       </div>
     </div>
   `;
