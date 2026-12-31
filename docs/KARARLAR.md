@@ -1,25 +1,27 @@
--*# Tasarım ve Teknik Kararlar
+# Tasarım ve Teknik Kararlar
 
-Bu dosya, **Nerede Ağrıyor?** geliştirilirken alınan temel kararları ve kısa gerekçelerini listeler.
+Bu dosya, **Nerede Ağrıyor?** geliştirilirken alınan temel kararları ve gerekçelerini tek paragraflık özetler hâlinde kaydeder.
 
-## Mimari ve Teknoloji
-- **Saf HTML + CSS + vanilla JS (ES modülleri):** Build adımı, bundler ve framework kullanılmadı. GitHub Pages üzerinden kök dizinden sıfır yapılandırmayla yayınlanır ve sunumda satır satır okunması kolaydır.
-- **Verinin ayrı `data/movements.json` dosyasında tutulması:** Hareket metinlerini koddan ayırır, içerik güncellemelerini kolaylaştırır ve yükleme hatası senaryosunu gerçekçi biçimde test etmeyi sağlar.
-- **Tek merkezi `state` nesnesi (`js/state.js`):** 5 ekran arasındaki geçişlerde veri dağınıklığını ve çelişkisini önler.
-- **Saf `js/plan.js` modülü:** Puanlama, kontrendike filtreleme ve güvenlik bayrakları DOM'a dokunmaz; Node üzerinden doğrudan test edilebilir.
+## Silüet İçin İzlenmiş SVG Kullanılması
 
-## Gövde SVG ve Etkileşim
-- **Tek inline SVG (`js/govde.js`):** `assets/govde.svg` içindeki izlenmiş insan silüeti (`<path class="siluet">`), zemin gölgesi (`<ellipse class="zemin">`) ve `clipPath` (`#govde-kirp`) içine kırpılmış 17 etkileşimli bölge alanı + eklem ayırıcı çizgileri kırpılmış `viewBox` (`74 12 128 345`) içinde inline basılır. Ek ağ isteği oluşmaz ve her `<g>` bölgesi klavye ve CSS ile doğrudan kontrol edilir.
-- **Taşmasız bölge döşemesi:** Bölgeler gövde sınırları içinde düzenli eğri hatlarla birbirine yaslanır; seçili olmayan bölgeler soluklaşır, seçili bölge vurgu rengiyle ayrışır.
-- **En fazla 3 bölge sınırı:** Kullanıcı 4. bölgeyi seçtiğinde en eski seçim düşürülür. Böylece plan odaklanmış ve 4 dakika sınırına yakın kalır.
-- **Önden görünüm kuralı:** `-sag` id'leri görüntünün sol tarafındadır; bu bilgi hem gövde altında hem `aria-label` metinlerinde açıkça verilir.
+İlk el çizimi path denemelerinde insan oranları ve kol/bacak ayrımı yeterince doğal durmadı; `assets/govde.svg` içindeki izlenmiş insan silüeti doğrudan `js/govde.js` içine `SILUET_D` olarak alındı ve `viewBox="74 12 128 345"` ile kadraja kırpıldı. Böylece hem ek ağ isteği olmadan tek inline SVG ile hızlı çizim elde edildi hem de mobil ve masaüstünde dengeli, tanınabilir bir gövde formu korundu.
 
-## Tasarım ve Erişilebilirlik
-- **Tek vurgu rengi (`#0f6b5c`) ve krem zemin (`#f7f5f1`):** Süsleme yerine hiyerarşi hedeflenir. Uyarı turuncusu (`#b45309`) sadece güvenlik bandında kullanılarak dikkati dağıtması önlenir.
-- **Görünür gerçek `<input type="radio">`:** Özel çiplerde radyo girdileri gizlenmez; klavye ve ekran okuyucu uyumu doğal olarak korunur.
-- **En az 4.5:1 kontrast ve 44px dokunma hedefi:** Mobil kullanıcıların ve klavyeyle gezenlerin rahat kullanması için tüm temel renk çiftleri 5:1 üzeri kontrastta tutuldu.
-- **Inline SVG ikonlar:** Lucide sınıf nitelikleri temizlenip doğrudan HTML içine alındı; ek ikon kütüphanesi veya CDN yükü yok.
+## Bölgelerin `clipPath` İle Kırpılması
 
-## Depolama ve Gizlilik
-- **Sadece `localStorage` ve JSON zorunluluğu (`js/store.js`):** Hesap, backend ve API anahtarı yoktur. Ham metin yerine sadece `JSON.stringify` / `JSON.parse` kullanılır; bozuk veri durumunda uygulama çökmeden boş durum gösterir.
-- **Tıbbi iddia yok:** Hareketler günlük mola/hareket rehberliği olarak sunulur. Altbilgide her zaman *"Tıbbi tavsiye değildir."* notu yer alır.
+Etkileşimli bölge poligonlarının kenarlarını doğrudan gövde eğrisine uydurmak karmaşık Bézier parçaları gerektirip bakım maliyetini artıracaktı. Bunun yerine tüm 17 bölge poligonu ve 13 eklem çizgisi `<g clip-path="url(#govde-kirp)">` içine alındı, `SILUET_D` dış konturu ise `pointer-events: none` ile en üst katmana (`path.siluet-cizgi`) kondu. Bu sayede poligonlar gövde dışına taşsa bile seçili dolgu pikselleri silüete tam kırpılıyor, dış kontur her zaman net kalıyor ve `tests/audit-clip.mjs` ile 0 boşluk / 0 çakışma / 0 sızıntı doğrulanıyor.
+
+## En Fazla 3 Bölge Sınırı
+
+Projenin temel vaadi, 40 dakikalık videolar arasında kaybolmadan 4 dakikalık uygulanabilir bir mikro-hareket planı sunmaktır. Kullanıcı çok sayıda bölge seçtiğinde 3 hareketlik planın odak noktası kaybolacağından sınır `MAX_REGIONS = 3` olarak belirlendi; 4. bölgeye tıklandığında en eski seçim otomatik çıkarılıp kullanıcıya hem satır içi uyarı hem de `aria-live` duyurusu veriliyor.
+
+## Güvenlik Bantları
+
+Uygulama tanı veya tedavi yerine geçmeyen bir mola rehberi olduğundan riskli durumları sessizce geçmek yerine görünür biçimde işaretlemek gerekir. `evaluateSafetyFlags` fonksiyonu `uyusma` veya `6 haftadan uzun süren zonklama` seçildiğinde turuncu bant, `ateş / travma sonrası` kutusu işaretlendiğinde kırmızı bant gösterir; aynı anda puanlama `"nazik"` hareketlere `+2` ekleyerek planı yumuşatır ve altbilgide her ekranda *"Tıbbi tavsiye değildir."* notu kalır.
+
+## `localStorage` Şeması
+
+Sunucu, hesap sistemi ve API anahtarı olmadan son planı hatırlamak ve 7 günlük takip şeridini göstermek için yalnızca tarayıcıdaki `localStorage` kullanıldı. Üç ayrı anahtar (`neredeAgriyor:lastPlan`, `neredeAgriyor:tracking`, `neredeAgriyor:preferences`) sadece `JSON.stringify` ve `JSON.parse` üzerinden yönetilir; ham string yazılmaz ve depolama boş, bozuk ya da erişilemez olduğunda `readJson` güvenli varsayılan değer döndürerek çökmeyi önler.
+
+## `diz` → `bacak` Yeniden Adlandırması
+
+Kırpılmış silüet üzerindeki alt ekstremite bölgesi kasık altından ayak bileğine kadar tüm bacağı (`y=197..332`) kapsadığı hâlde eski kimliği `diz-sag` / `diz-sol` olarak kalmıştı ve bu isim ekranda kafa karışıklığı yaratıyordu. Ayrıca bölgedeki hareketler (baldır germe, otururken bacak uzatma, üst bacak germe) zaten tüm bacağa hitap ettiğinden kimlikler `bacak-sag` / `bacak-sol`, etiketler `"Sağ bacak"` / `"Sol bacak"` olarak güncellendi; `movements.json` içindeki iki başlık (`Otururken sağ/sol bacak uzatma`) ve tüm `alternatif_id` bağlantıları tutarlı hâle getirildi.
