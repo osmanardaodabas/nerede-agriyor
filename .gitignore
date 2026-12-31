@@ -1,3 +1,5 @@
 node_modules
 .DS_Store
 folder.txt
+chrome-profile/
+*.log
