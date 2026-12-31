@@ -53,7 +53,9 @@ docs/
   KARARLAR.md           Tasarım ve teknik kararların gerekçeleri
   KOD-REHBERI.md        Tıklamanın state'ten ekrana zinciri (sunum rehberi)
   KAYNAKCA.md           55 hareket için kaynak eşleme tablosu
-  DENEME-KAYDI.md       Kullanıcı testi kaydı şablonu
+  DENEME-KAYDI.md       Kullanıcı testi kaydı şablonu ve ajan koşu kayıtları
+  once.png              Önce karşılaştırma görseli (208b561, 1040×680)
+  sonra.png             Sonra karşılaştırma görseli (güncel hâl, 1040×680)
 tests/
   audit-clip.mjs        clipPath, 5px ızgara ve piksel sızıntı regresyon testi
   README.md             Test betikleri çalıştırma rehberi
