@@ -94,6 +94,7 @@ export function renderRegionScreen(handlers) {
 
     <div class="region-layout">
       <div class="body-panel">
+        <p class="body-panel-hint">Bölgeye dokun, en fazla 3 seç</p>
         <div id="body-svg-host" class="body-svg-host"></div>
         <p class="body-caption">Önden görünüm: görüntünün sol tarafı senin sağ tarafındır.</p>
       </div>
