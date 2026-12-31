@@ -240,6 +240,8 @@ try {
     const clip = svg.querySelector("#govde-kirp path");
     const sil = svg.querySelector(".siluet");
     const wrapper = svg.querySelector("g[clip-path]");
+    const touchGroup = svg.querySelector("g.dokunma");
+    const touchAreas = [...svg.querySelectorAll("g.dokunma .dokunma-alani")];
     const silLine = svg.querySelector(".siluet-cizgi");
     const regions = [...svg.querySelectorAll("g.bolge")];
     const order = [...svg.children].map((el) =>
@@ -251,6 +253,8 @@ try {
       clipMatchesSil: !!clip && !!sil && clip.getAttribute("d") === sil.getAttribute("d"),
       wrapperComputedClipPath: getComputedStyle(wrapper).clipPath,
       regionCount: regions.length,
+      touchGroupOutsideClip: !!touchGroup && !wrapper.contains(touchGroup),
+      touchAreaCount: touchAreas.length,
       allRegionsInsideWrapper: regions.every((g) => wrapper.contains(g)),
       jointsInsideWrapper: wrapper.contains(svg.querySelector(".eklemler")),
       silLineOutsideWrapper: !wrapper.contains(silLine),
@@ -261,9 +265,11 @@ try {
   console.log("[2] DOM & clipPath:", JSON.stringify(domAudit));
   assert(domAudit.hasClipPath && domAudit.clipMatchesSil, "clipPath path eksik veya SILUET_D ile uyuşmuyor");
   assert(domAudit.wrapperComputedClipPath === 'url("#govde-kirp")', `Beklenen clipPath url("#govde-kirp"), gelen: ${domAudit.wrapperComputedClipPath}`);
+  assert(domAudit.touchGroupOutsideClip, "g.dokunma kırpma sarmalayıcısının dışında değil");
+  assert(domAudit.touchAreaCount === REGION_AREAS.length, `dokunma-alani sayısı uyuşmuyor: ${domAudit.touchAreaCount}`);
   assert(domAudit.allRegionsInsideWrapper && domAudit.jointsInsideWrapper && domAudit.silLineOutsideWrapper, "Katman sarmalama sırası hatalı");
   assert(
-    JSON.stringify(domAudit.order) === JSON.stringify(["defs", "ellipse.zemin", "path.siluet", "g[clip-path]", "path.siluet-cizgi"]),
+    JSON.stringify(domAudit.order) === JSON.stringify(["defs", "ellipse.zemin", "path.siluet", "g.dokunma", "g[clip-path]", "path.siluet-cizgi"]),
     `Beklenmeyen SVG çocuk sırası: ${domAudit.order.join(" -> ")}`
   );
   assert(domAudit.regionCount === REGION_AREAS.length, `Bölge sayısı uyuşmuyor: ${domAudit.regionCount}`);
