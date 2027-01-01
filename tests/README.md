@@ -7,6 +7,7 @@ Bu klasör, **Nerede Ağrıyor?** projesinin otomatik geometri, kırpma ve regre
 ## Betikler
 
 - `tests/audit-clip.mjs` — `SILUET_D` ve `clipPath#govde-kirp` yapısını, 5px ızgara kapsamasını (0 boşluk / 0 çakışma), 17 bölgenin tamamında gerçek piksel kırpma sızıntısını, 360px mobil taşmayı ve `?s=a` / `?s=b` senaryolarını doğrular.
+- `tests/test-neighbor-leak.mjs` — `360×740` mobil emülasyonda 10 komşu bölge çiftinde ortak sınırın her iki tarafına 3 px ve 5 px içeri toplam 40 noktada `elementFromPoint()` atarak yanlış bölge sızması olup olmadığını kontrol eder (kendi geçici sunucusunu açar, ayrı sunucu gerekmez).
 
 ## Çalıştırma
 
@@ -16,4 +17,7 @@ node tests/audit-clip.mjs
 
 # Ekran görüntülerini belirtilen klasöre kaydederek
 node tests/audit-clip.mjs --out-dir ./tmp-screenshots
+
+# Komşu sızma testi (sunucu gerekmez)
+node tests/test-neighbor-leak.mjs
 ```
