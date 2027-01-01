@@ -128,6 +128,17 @@ function buildTouchPathD(region, scalePxPerUnit = DEFAULT_SCALE_PX_PER_UNIT) {
   y1 = Math.max(VIEWBOX_BOUNDS.minY, y1);
   y2 = Math.min(VIEWBOX_BOUNDS.maxY, y2);
 
+  // Komşu bölge sınırı sızmalarını önle:
+  // - boyun omuz üstüne (y > 73) taşmaz; yukarı doğru büyür (baş içi g[clip-path]'te üsttedir)
+  // - ayak bacak altına (y < 332) taşmaz; aşağı doğru viewBox kenarına kadar büyür
+  if (region.id === "boyun") {
+    y2 = b.maxY;
+    y1 = Math.max(VIEWBOX_BOUNDS.minY, y2 - targetH);
+  } else if (region.id === "ayak-sag" || region.id === "ayak-sol") {
+    y1 = b.minY;
+    y2 = Math.min(VIEWBOX_BOUNDS.maxY, y1 + targetH);
+  }
+
   return `M${x1.toFixed(2)},${y1.toFixed(2)} L${x2.toFixed(2)},${y1.toFixed(2)} L${x2.toFixed(2)},${y2.toFixed(2)} L${x1.toFixed(2)},${y2.toFixed(2)} Z`;
 }
 
