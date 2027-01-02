@@ -933,8 +933,9 @@
   padding-top: var(--space-2);
 }
 
-.plan-actions .btn-ghost {
-  margin-left: auto;
+.plan-actions .btn-ghost,
+.tracking-layout .panel-actions #btn-tracking-back {
+  margin-right: auto;
 }
 
 /* Hata / boş durum kutusu */
