@@ -657,11 +657,11 @@ export function renderTrackingScreen({ days, lastPlan, onStartNew, onGoBack }) {
       </div>
 
       <div class="panel-actions">
-        <button type="button" class="btn btn-primary" id="btn-tracking-new">Yeni plan oluştur</button>
         <button type="button" class="btn btn-secondary" id="btn-tracking-back">
           ${ICONS.arrowLeft}
           <span>Girişe dön</span>
         </button>
+        <button type="button" class="btn btn-primary" id="btn-tracking-new">Yeni plan oluştur</button>
       </div>
     </div>
   `;
