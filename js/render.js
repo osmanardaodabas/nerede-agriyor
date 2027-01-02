@@ -497,7 +497,8 @@ export function renderPlanScreen(handlers) {
     `;
   }).join("");
 
-  const doneBtnText = handlers.todayCompleted ? "Bugün tamamlandı" : "Bugün tamamladım";
+  const doneBtnText = handlers.todayCompleted ? "Bugün tamamlandı" : "Tamamladım";
+  const doneBtnAria = handlers.todayCompleted ? "Bugünkü plan tamamlandı" : "Bugünkü planı tamamladım olarak işaretle";
   const doneBtnClass = handlers.todayCompleted ? "btn btn-secondary" : "btn btn-primary";
 
   container.innerHTML = `
@@ -537,7 +538,7 @@ export function renderPlanScreen(handlers) {
           ${ICONS.rotateCcw}
           <span>Yeni plan</span>
         </button>
-        <button type="button" class="${doneBtnClass}" id="btn-mark-done">
+        <button type="button" class="${doneBtnClass}" id="btn-mark-done" aria-label="${doneBtnAria}">
           ${ICONS.check}
           <span>${doneBtnText}</span>
         </button>
@@ -648,7 +649,7 @@ export function renderTrackingScreen({ days, lastPlan, onStartNew, onGoBack }) {
         <ul class="week-strip" aria-label="Son 7 günlük tamamlama durumu">
           ${stripMarkup}
         </ul>
-        ${completedCount === 0 ? `<p class="outcome-text">Henüz işaretli gün yok. Bugünkü planını bitirdiğinde "Bugün tamamladım" butonuna bas.</p>` : ""}
+        ${completedCount === 0 ? `<p class="outcome-text">Henüz işaretli gün yok. Bugünkü planını bitirdiğinde "Tamamladım" butonuna bas.</p>` : ""}
       </div>
 
       <div class="tracking-card">

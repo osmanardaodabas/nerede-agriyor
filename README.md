@@ -8,7 +8,7 @@ Ağrı Haritası; masa başı çalışan birinin ekrandaki insan silüeti üzeri
 
 1. **Bölge seç:** Girişten **Başla** de ve insan silüeti üzerinde en fazla 3 ağrı bölgesi işaretle.
 2. **Ağrı tipini işaretle:** Ağrı tipini ve süresini seç; varsa ateş veya travma kutusunu belirt.
-3. **Planını al:** 3 hareketten oluşan 4 dakikalık planını gör, **Yapamadım** veya **Bugün tamamladım** ile ilerle.
+3. **Planını al:** 3 hareketten oluşan 4 dakikalık planını gör, **Yapamadım** veya **Tamamladım** ile ilerle.
 
 ## Demo senaryoları
 
