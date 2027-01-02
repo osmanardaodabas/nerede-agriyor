@@ -529,17 +529,17 @@ export function renderPlanScreen(handlers) {
       </div>
 
       <div class="plan-actions">
-        <button type="button" class="${doneBtnClass}" id="btn-mark-done">
-          ${ICONS.check}
-          <span>${doneBtnText}</span>
+        <button type="button" class="btn btn-ghost" id="btn-plan-back">
+          ${ICONS.arrowLeft}
+          <span>Geri</span>
         </button>
         <button type="button" class="btn btn-secondary" id="btn-new-plan">
           ${ICONS.rotateCcw}
           <span>Yeni plan</span>
         </button>
-        <button type="button" class="btn btn-ghost" id="btn-plan-back">
-          ${ICONS.arrowLeft}
-          <span>Geri</span>
+        <button type="button" class="${doneBtnClass}" id="btn-mark-done">
+          ${ICONS.check}
+          <span>${doneBtnText}</span>
         </button>
       </div>
     </div>
