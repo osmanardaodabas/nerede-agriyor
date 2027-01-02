@@ -497,7 +497,7 @@ export function renderPlanScreen(handlers) {
     `;
   }).join("");
 
-  const doneBtnText = handlers.todayCompleted ? "Bugün tamamlandı" : "Bugün yaptım";
+  const doneBtnText = handlers.todayCompleted ? "Bugün tamamlandı" : "Bugün tamamladım";
   const doneBtnClass = handlers.todayCompleted ? "btn btn-secondary" : "btn btn-primary";
 
   container.innerHTML = `
@@ -648,7 +648,7 @@ export function renderTrackingScreen({ days, lastPlan, onStartNew, onGoBack }) {
         <ul class="week-strip" aria-label="Son 7 günlük tamamlama durumu">
           ${stripMarkup}
         </ul>
-        ${completedCount === 0 ? `<p class="outcome-text">Henüz işaretli gün yok. Bugünkü planını bitirdiğinde "Bugün yaptım" butonuna bas.</p>` : ""}
+        ${completedCount === 0 ? `<p class="outcome-text">Henüz işaretli gün yok. Bugünkü planını bitirdiğinde "Bugün tamamladım" butonuna bas.</p>` : ""}
       </div>
 
       <div class="tracking-card">

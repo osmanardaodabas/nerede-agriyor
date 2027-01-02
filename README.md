@@ -8,7 +8,7 @@ Masa başı çalışan biri, ekrandaki insan silüeti üzerinde ağrıyan bölge
 
 1. **Bölge seç:** Girişten **Başla** de ve insan silüeti üzerinde en fazla 3 ağrı bölgesi işaretle.
 2. **Ağrı tipini işaretle:** Ağrı tipini ve süresini seç; varsa ateş veya travma kutusunu belirt.
-3. **Planını al:** 3 hareketten oluşan 4 dakikalık planını gör, **Yapamadım** veya **Bugün yaptım** ile ilerle.
+3. **Planını al:** 3 hareketten oluşan 4 dakikalık planını gör, **Yapamadım** veya **Bugün tamamladım** ile ilerle.
 
 ## Demo senaryoları
 
