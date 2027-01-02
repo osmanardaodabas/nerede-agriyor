@@ -27,3 +27,14 @@ Karşılaştırma, silüet ve bölge katmanının yeniden kurulduğu sürüm ge�
 - Yapılan iyileştirme: (1) 3. seçim tamamlandığında sınır uyarısı gösterilip `aria-live="polite"` ile duyuruldu (`1d0df84`). (2) `g[clip-path]` dışına ve görünür bölgelerin altına şeffaf `g.dokunma` katmanı eklendi (`a268801`, test güncellemesi `9acd398`): `boyun: 36×18 → 137×45px`, `ayak-sag: 26×22 → 68×45px`, `ayak-sol: 25×22 → 69×45px`, `el-sag: 17×21 → 40×45px` (`211 → 1569` hit px), `el-sol: 18×21 → 39×45px` (`212 → 1514` hit px), `elbilegi-sag: 17×22 → 41×33px`, `omuz-sag: 13×48 → 35×59px`, `dirsek-sag: 23×68 → 45×68px`, `bas: 41×45 → 137×45px`, `bacak-sag/sol: 36×158 → 68–69×158px`; 17/17 merkez tıklaması doğru.
 - Önce: ![önce](deneme-2-once.png)
 - Sonra: ![sonra](deneme-2-sonra.png)
+
+## Deneme 3
+- Deneyen kişi: Arkadaş (gerçek kullanıcı)
+- Tarih: 2027-01-02
+- Cihaz / tarayıcı: masaüstü, tarayıcı belirtilmedi
+- Verilen tek cümle: "Kendi ağrına uygun bir plan almayı dene."
+- Takıldığı adım: bölge seçiminde hover geri bildirimi yalnızca ilk seçimde çalıştı; buton sıraları ve adı kafa karıştırdı
+- Gözlem: (1) İlk seçim öncesinde fare bölge üzerine gelince renk değişiyor ancak 1. seçim yapıldıktan sonra (`.has-selection` eklendiğinde) 2. ve 3. bölge üzerinde hover rengi değişmiyordu (`rgba(217, 212, 201, 0.55)` sabit kalıyordu). (2) Giriş ekranında uygulama adının ne yaptığını tek bakışta söyleyen kısa açıklayıcı satır eksik bulundu. (3) Plan ekranında birincil tamamlama butonu solda, `Geri` butonu sağda duruyordu. (4) `"Bugün yaptım"` etiketi yerine `"Bugün tamamladım"` ifadesi daha doğal bulundu. (5) Takip ekranında `Yeni plan oluştur` solda, `Girişe dön` sağda duruyordu.
+- Yapılan iyileştirme: (1) `645430c` — `.has-selection` özgüllüğü (`(0,5,0)`) `.bolge:hover` (`(0,4,0)`) kuralını eziyordu; `:hover` ve `:focus-visible` seçicileri güçlendirildi ve `tests/audit-clip.mjs`'e kalıcı hover kontrolü eklendi (0/1/2 seçili: `3/3 PASS`). (2) `2a105f4` — H1 altına `"Ağrıyan bölgeyi seç, 4 dakikalık mikro-hareket planı al."` satırı eklendi ve `<title>` güncellendi; depo adı ve canlı URL bozulmasın diye sabit tutulduğu için isimlendirme maddesi kısmi çözüldü. (3) `15410df` — plan ekranında DOM ve görsel sıra `Geri → Yeni plan → Bugün tamamladım` yapıldı. (4) `fd54da3` — `"Bugün yaptım"` etiketi `js/render.js` ve `README.md` içinde `"Bugün tamamladım"` olarak güncellendi. (5) `8c9d4bd` — takip ekranında DOM ve görsel sıra `Girişe dön → Yeni plan oluştur` yapıldı.
+- Önce: ![önce](deneme-3-once.png)
+- Sonra: ![sonra](deneme-3-sonra.png)
