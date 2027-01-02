@@ -36,5 +36,14 @@ Karşılaştırma, silüet ve bölge katmanının yeniden kurulduğu sürüm ge�
 - Takıldığı adım: bölge seçiminde hover geri bildirimi yalnızca ilk seçimde çalıştı; buton sıraları ve adı kafa karıştırdı
 - Gözlem: (1) İlk seçim öncesinde fare bölge üzerine gelince renk değişiyor ancak 1. seçim yapıldıktan sonra (`.has-selection` eklendiğinde) 2. ve 3. bölge üzerinde hover rengi değişmiyordu (`rgba(217, 212, 201, 0.55)` sabit kalıyordu). (2) Giriş ekranında uygulama adının ne yaptığını tek bakışta söyleyen kısa açıklayıcı satır eksik bulundu. (3) Plan ekranında birincil tamamlama butonu solda, `Geri` butonu sağda duruyordu. (4) `"Bugün yaptım"` etiketi yerine `"Bugün tamamladım"` ifadesi daha doğal bulundu. (5) Takip ekranında `Yeni plan oluştur` solda, `Girişe dön` sağda duruyordu.
 - Yapılan iyileştirme: (1) `645430c` — `.has-selection` özgüllüğü (`(0,5,0)`) `.bolge:hover` (`(0,4,0)`) kuralını eziyordu; `:hover` ve `:focus-visible` seçicileri güçlendirildi ve `tests/audit-clip.mjs`'e kalıcı hover kontrolü eklendi (0/1/2 seçili: `3/3 PASS`). (2) `2a105f4` — H1 altına `"Ağrıyan bölgeyi seç, 4 dakikalık mikro-hareket planı al."` satırı eklendi ve `<title>` güncellendi; depo adı ve canlı URL bozulmasın diye sabit tutulduğu için isimlendirme maddesi kısmi çözüldü. (3) `15410df` — plan ekranında DOM ve görsel sıra `Geri → Yeni plan → Bugün tamamladım` yapıldı. (4) `fd54da3` — `"Bugün yaptım"` etiketi `js/render.js` ve `README.md` içinde `"Bugün tamamladım"` olarak güncellendi. (5) `8c9d4bd` — takip ekranında DOM ve görsel sıra `Girişe dön → Yeni plan oluştur` yapıldı.
+- Görsel notu: Aşağıdaki `deneme-3-once.png` / `deneme-3-sonra.png` çifti (`1280×900`, `?s=a`) plan ekranındaki buton sırası ve etiket düzeltmesini (`Bugün yaptım | Yeni plan | Geri` → `Geri | Yeni plan | Bugün tamamladım`) gösterir; hover düzeltmesi ise alttaki ölçüm tablosuyla kanıtlanmıştır.
 - Önce: ![önce](deneme-3-once.png)
 - Sonra: ![sonra](deneme-3-sonra.png)
+
+### Hover Ölçüm Tablosu (`1280×900`, CDP fare hareketi)
+
+| Aşama | Bölge | Önceki `fill` (düzeltme öncesi) | Hover `fill` (düzeltme öncesi) | Hover `fill` (düzeltme sonrası) | Sonuç |
+|---|---|---|---|---|---|
+| 1. seçim öncesi (`0` seçili) | `ust-sirt` | `rgba(0, 0, 0, 0)` | `rgba(15, 107, 92, 0.28)` (`değişti`) | `rgba(15, 107, 92, 0.28)` | PASS |
+| 2. seçim öncesi (`1` seçili) | `bacak-sag` | `rgba(217, 212, 201, 0.55)` | `rgba(217, 212, 201, 0.55)` (`değişmedi`) | `rgba(15, 107, 92, 0.28)` | PASS |
+| 3. seçim öncesi (`2` seçili) | `omuz-sol` | `rgba(217, 212, 201, 0.55)` | `rgba(217, 212, 201, 0.55)` (`değişmedi`) | `rgba(15, 107, 92, 0.28)` | PASS |
