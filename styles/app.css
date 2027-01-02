@@ -372,9 +372,11 @@
 .body-svg .bolge-alan { fill: transparent; pointer-events: all; transition: fill 120ms ease; }
 .body-svg .eklemler line { stroke: #e9e5dd; stroke-width: 1.1; pointer-events: none; }
 .body-svg.has-selection .bolge:not(.is-selected) .bolge-alan { fill: rgba(217, 212, 201, .55); }
-.body-svg .bolge:hover .bolge-alan { fill: rgba(15, 107, 92, 0.28); }
+.body-svg .bolge:hover .bolge-alan,
+.body-svg.has-selection .bolge:not(.is-selected):hover .bolge-alan { fill: rgba(15, 107, 92, 0.28); }
 .body-svg .bolge.is-selected .bolge-alan { fill: rgba(15, 107, 92, 0.55); stroke: #0f6b5c; stroke-width: 1.5; }
-.body-svg .bolge:focus-visible .bolge-alan { fill: rgba(15, 107, 92, 0.32); stroke: #1d1d1b; stroke-width: 2.5; }
+.body-svg .bolge:focus-visible .bolge-alan,
+.body-svg.has-selection .bolge:not(.is-selected):focus-visible .bolge-alan { fill: rgba(15, 107, 92, 0.32); stroke: #1d1d1b; stroke-width: 2.5; }
 
 .body-panel-hint {
   font-size: var(--text-xs);

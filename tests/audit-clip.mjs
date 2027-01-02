@@ -385,7 +385,47 @@ try {
   console.log(`[5] Mobil 360px: scrollW=${mobile.scrollW}, innerW=${mobile.innerW}`);
   assert(mobile.scrollW === mobile.innerW, `360px yatay taşma var: ${mobile.scrollW} > ${mobile.innerW}`);
 
-  // E) Senaryo linkleri
+  // E) Seçim varken hover geri bildirimi regresyonu (1., 2. ve 3. seçim öncesi)
+  await send("Emulation.setDeviceMetricsOverride", { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false });
+  await send("Page.navigate", { url: `${baseUrl}/` });
+  await new Promise((r) => setTimeout(r, 500));
+  await ev(`document.getElementById("btn-start").click()`);
+  await new Promise((r) => setTimeout(r, 250));
+
+  const findVisibleHit = async (regionId) => ev(`(() => {
+    const r = document.querySelector("#${regionId} .bolge-alan").getBoundingClientRect();
+    for (let y = Math.floor(r.top) + 4; y <= Math.ceil(r.bottom) - 4; y += 3) {
+      for (let x = Math.floor(r.left) + 4; x <= Math.ceil(r.right) - 4; x += 3) {
+        const el = document.elementFromPoint(x, y);
+        const g = el && el.closest && el.closest("g.bolge");
+        if (g && g.id === "${regionId}") return { x, y };
+      }
+    }
+    return null;
+  })()`);
+
+  const hoverCheck = async (regionId) => {
+    await send("Input.dispatchMouseEvent", { type: "mouseMoved", x: 5, y: 5 });
+    await new Promise((r) => setTimeout(r, 150));
+    const before = await ev(`getComputedStyle(document.querySelector("#${regionId} .bolge-alan")).fill`);
+    const pt = await findVisibleHit(regionId);
+    assert(pt, `Hover noktası bulunamadı: ${regionId}`);
+    await send("Input.dispatchMouseEvent", { type: "mouseMoved", x: pt.x, y: pt.y });
+    await new Promise((r) => setTimeout(r, 180));
+    const after = await ev(`getComputedStyle(document.querySelector("#${regionId} .bolge-alan")).fill`);
+    return { regionId, before, after, changed: before !== after };
+  };
+
+  const hoverResults = [];
+  hoverResults.push(await hoverCheck("ust-sirt"));
+  await ev(`document.getElementById("ust-sirt").dispatchEvent(new MouseEvent("click", { bubbles: true }))`);
+  hoverResults.push(await hoverCheck("bacak-sag"));
+  await ev(`document.getElementById("bacak-sag").dispatchEvent(new MouseEvent("click", { bubbles: true }))`);
+  hoverResults.push(await hoverCheck("omuz-sol"));
+  console.log("[6] Hover kontrolü (0/1/2 seçili):", JSON.stringify(hoverResults));
+  assert(hoverResults.every((h) => h.changed), `Seçim sonrası hover değişmedi: ${JSON.stringify(hoverResults)}`);
+
+  // F) Senaryo linkleri
   await send("Emulation.setDeviceMetricsOverride", { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false });
   await send("Page.navigate", { url: `${baseUrl}/?s=a` });
   await new Promise((r) => setTimeout(r, 500));
@@ -393,12 +433,12 @@ try {
   await send("Page.navigate", { url: `${baseUrl}/?s=b` });
   await new Promise((r) => setTimeout(r, 500));
   const sB = await ev(`({ moves: [...document.querySelectorAll(".movement-name")].map(e => e.textContent.trim()), banner: document.querySelector(".safety-banner-title")?.textContent?.trim() || "none" })`);
-  console.log(`[6] ?s=a:`, JSON.stringify(sA));
-  console.log(`[6] ?s=b:`, JSON.stringify(sB));
+  console.log(`[7] ?s=a:`, JSON.stringify(sA));
+  console.log(`[7] ?s=b:`, JSON.stringify(sB));
   assert(sA.moves.length === 3 && sA.banner === "none", "?s=a senaryosu bozuldu");
   assert(sB.moves.length === 3 && sB.banner.includes("Uyuşma"), "?s=b senaryosu bozuldu");
 
-  console.log(`[7] Hatalar: exceptions=${exceptions.length}, consoleErrors=${consoleErrors.length}, networkFailures=${networkFailures.length}`);
+  console.log(`[8] Hatalar: exceptions=${exceptions.length}, consoleErrors=${consoleErrors.length}, networkFailures=${networkFailures.length}`);
   assert(exceptions.length === 0 && consoleErrors.length === 0 && networkFailures.length === 0, "Konsol veya ağ hatası bulundu");
   console.log("OK: Tüm kırpma ve regresyon kontrolleri geçti.");
 } finally {
