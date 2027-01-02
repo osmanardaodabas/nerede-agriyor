@@ -1,6 +1,6 @@
 # Kod Rehberi (Sunum İçin Akış Zinciri)
 
-Bu rehber, **Nerede Ağrıyor?** uygulamasındaki bir tıklamanın veriden ekrana uzanan zincirini satır satır açıklar.
+Bu rehber, **Ağrı Haritası** uygulamasındaki bir tıklamanın veriden ekrana uzanan zincirini satır satır açıklar.
 
 ## 1. Genel Akış Zinciri
 

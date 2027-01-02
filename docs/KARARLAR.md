@@ -1,6 +1,6 @@
 # Tasarım ve Teknik Kararlar
 
-Bu dosya, **Nerede Ağrıyor?** geliştirilirken alınan temel kararları ve gerekçelerini tek paragraflık özetler hâlinde kaydeder.
+Bu dosya, **Ağrı Haritası** geliştirilirken alınan temel kararları ve gerekçelerini tek paragraflık özetler hâlinde kaydeder.
 
 ## Silüet İçin İzlenmiş SVG Kullanılması
 

@@ -1,6 +1,6 @@
-# Nerede Ağrıyor?
+# Ağrı Haritası
 
-Masa başı çalışan biri, ekrandaki insan silüeti üzerinde ağrıyan bölgeyi tıklar, ağrı tipini ve süresini seçer, karşılığında 4 dakikalık kişisel mikro-hareket planı alır.
+Ağrı Haritası; masa başı çalışan birinin ekrandaki insan silüeti üzerinde ağrıyan bölgeyi tıklayıp ağrı tipini ve süresini seçerek 4 dakikalık kişisel mikro-hareket planı aldığı tek sayfalık bir web uygulamasıdır.
 
 **Canlı uygulama:** https://osmanardaodabas.github.io/nerede-agriyor/
 
@@ -91,3 +91,5 @@ MIT lisansı ile yayınlanmıştır — ayrıntılar için [LICENSE](LICENSE).
 ## Tıbbi tavsiye değildir
 
 Tıbbi tavsiye değildir. Bu uygulama günlük mola ve hafif hareket rehberliği amaçlıdır; tanı veya tedavi yerine geçmez.
+
+Depo adı (`nerede-agriyor`) tarihseldir; ürün adı Ağrı Haritası'dır.
